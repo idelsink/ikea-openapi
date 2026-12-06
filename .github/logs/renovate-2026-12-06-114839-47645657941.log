@@ -1,0 +1,2209 @@
+[2026-12-06T11:47:34.731Z] [command]/usr/bin/docker run --rm --volume /home/runner/work/renovate-runner/renovate-runner/config.js:/usr/src/app/config.js:ro --volume /home/runner/work/_temp/renovate-cache/renovate/repository:/tmp/renovate/cache/renovate/repository --env RENOVATE_RUNNER_REPO --env RENOVATE_TOKEN --env RENOVATE_REPOSITORIES --env LOG_LEVEL --env CI ghcr.io/renovatebot/renovate:45.15.3@sha256:f4c70585410bf5dde200c00985dd518991257dad21d55e455e071269a0fbe726
+[2026-12-06T11:47:34.907Z] Unable to find image 'ghcr.io/renovatebot/renovate:45.15.3@sha256:f4c70585410bf5dde200c00985dd518991257dad21d55e455e071269a0fbe726' locally
+[2026-12-06T11:47:35.924Z] ghcr.io/renovatebot/renovate@sha256:f4c70585410bf5dde200c00985dd518991257dad21d55e455e071269a0fbe726: Pulling from renovatebot/renovate
+[2026-12-06T11:47:36.394Z] 4f4fb700ef54: Pulling fs layer
+[2026-12-06T11:47:36.394Z] 2a5910ce607f: Pulling fs layer
+[2026-12-06T11:47:36.394Z] 131508247252: Pulling fs layer
+[2026-12-06T11:47:36.394Z] bc7b070c717d: Pulling fs layer
+[2026-12-06T11:47:36.395Z] 3c976e2e81ef: Pulling fs layer
+[2026-12-06T11:47:36.395Z] 8c60c7840270: Pulling fs layer
+[2026-12-06T11:47:36.395Z] 2ecf710ec466: Pulling fs layer
+[2026-12-06T11:47:36.395Z] c94c9a276d7e: Pulling fs layer
+[2026-12-06T11:47:36.395Z] aaa71599f035: Pulling fs layer
+[2026-12-06T11:47:36.395Z] d05bf4dbec87: Pulling fs layer
+[2026-12-06T11:47:36.395Z] 9cc230d64041: Pulling fs layer
+[2026-12-06T11:47:36.410Z] 4f4fb700ef54: Already exists
+[2026-12-06T11:47:36.610Z] 9cc230d64041: Download complete
+[2026-12-06T11:47:36.610Z] 3c976e2e81ef: Download complete
+[2026-12-06T11:47:36.711Z] 2a5910ce607f: Download complete
+[2026-12-06T11:47:36.712Z] 131508247252: Download complete
+[2026-12-06T11:47:36.912Z] c94c9a276d7e: Download complete
+[2026-12-06T11:47:36.914Z] d05bf4dbec87: Download complete
+[2026-12-06T11:47:38.110Z] 8c60c7840270: Download complete
+[2026-12-06T11:47:39.310Z] aaa71599f035: Download complete
+[2026-12-06T11:47:39.310Z] 2ecf710ec466: Download complete
+[2026-12-06T11:47:39.310Z] 1b30a2756868: Download complete
+[2026-12-06T11:47:39.311Z] bc7b070c717d: Download complete
+[2026-12-06T11:47:39.315Z] 3c976e2e81ef: Pull complete
+[2026-12-06T11:47:39.817Z] 8c60c7840270: Pull complete
+[2026-12-06T11:47:40.216Z] 2ecf710ec466: Pull complete
+[2026-12-06T11:47:40.414Z] c94c9a276d7e: Pull complete
+[2026-12-06T11:47:43.013Z] 131508247252: Pull complete
+[2026-12-06T11:47:43.014Z] d05bf4dbec87: Pull complete
+[2026-12-06T11:47:43.017Z] bc7b070c717d: Pull complete
+[2026-12-06T11:47:49.493Z] 4f4fb700ef54: Pull complete
+[2026-12-06T11:47:49.495Z] 9cc230d64041: Pull complete
+[2026-12-06T11:47:49.495Z] 2a5910ce607f: Pull complete
+[2026-12-06T11:47:49.496Z] aaa71599f035: Pull complete
+[2026-12-06T11:47:49.497Z] Digest: sha256:f4c70585410bf5dde200c00985dd518991257dad21d55e455e071269a0fbe726
+[2026-12-06T11:47:49.497Z] Status: Downloaded newer image for ghcr.io/renovatebot/renovate@sha256:f4c70585410bf5dde200c00985dd518991257dad21d55e455e071269a0fbe726
+[2026-12-06T11:47:59.160Z]  INFO: Renovate started
+[2026-12-06T11:47:59.160Z]        "renovateVersion": "45.15.3"
+[2026-12-06T11:47:59.160Z] DEBUG: Using RE2 regex engine
+[2026-12-06T11:47:59.161Z] DEBUG: Parsing configs
+[2026-12-06T11:47:59.163Z] DEBUG: Checking for config file in config.js
+[2026-12-06T11:47:59.168Z]  WARN: Config needs migrating
+[2026-12-06T11:47:59.168Z]        "configType": "config.js",
+[2026-12-06T11:47:59.168Z]        "originalConfig": {
+[2026-12-06T11:47:59.168Z]          "platform": "github",
+[2026-12-06T11:47:59.168Z]          "repositoryCache": "enabled",
+[2026-12-06T11:47:59.168Z]          "allowedUnsafeExecutions": ["mise"],
+[2026-12-06T11:47:59.168Z]          "dependencyDashboardFooter": "- [ ] <!-- trigger-run --> Trigger a Renovate run - [workflow runs & logs ↗](https://github.com/idelsink/renovate-runner/actions/workflows/renovate.yaml)",
+[2026-12-06T11:47:59.168Z]          "onboardingConfig": {
+[2026-12-06T11:47:59.168Z]            "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-06T11:47:59.168Z]            "extends": ["github>idelsink/renovate-runner"]
+[2026-12-06T11:47:59.168Z]          }
+[2026-12-06T11:47:59.168Z]        },
+[2026-12-06T11:47:59.168Z]        "migratedConfig": {
+[2026-12-06T11:47:59.168Z]          "platform": "github",
+[2026-12-06T11:47:59.168Z]          "repositoryCache": "enabled",
+[2026-12-06T11:47:59.168Z]          "allowedUnsafeExecutions": ["mise"],
+[2026-12-06T11:47:59.168Z]          "dependencyDashboard": {
+[2026-12-06T11:47:59.168Z]            "footer": "- [ ] <!-- trigger-run --> Trigger a Renovate run - [workflow runs & logs ↗](https://github.com/idelsink/renovate-runner/actions/workflows/renovate.yaml)"
+[2026-12-06T11:47:59.168Z]          },
+[2026-12-06T11:47:59.168Z]          "onboardingConfig": {
+[2026-12-06T11:47:59.168Z]            "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-06T11:47:59.168Z]            "extends": ["github>idelsink/renovate-runner"]
+[2026-12-06T11:47:59.168Z]          }
+[2026-12-06T11:47:59.168Z]        }
+[2026-12-06T11:47:59.175Z] DEBUG: No additional config file found specified - skipping
+[2026-12-06T11:47:59.186Z] DEBUG: File config
+[2026-12-06T11:47:59.186Z]        "config": {
+[2026-12-06T11:47:59.186Z]          "platform": "github",
+[2026-12-06T11:47:59.186Z]          "repositoryCache": "enabled",
+[2026-12-06T11:47:59.186Z]          "allowedUnsafeExecutions": ["mise"],
+[2026-12-06T11:47:59.186Z]          "dependencyDashboard": {
+[2026-12-06T11:47:59.186Z]            "footer": "- [ ] <!-- trigger-run --> Trigger a Renovate run - [workflow runs & logs ↗](https://github.com/idelsink/renovate-runner/actions/workflows/renovate.yaml)"
+[2026-12-06T11:47:59.186Z]          },
+[2026-12-06T11:47:59.186Z]          "onboardingConfig": {
+[2026-12-06T11:47:59.186Z]            "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-06T11:47:59.186Z]            "extends": ["github>idelsink/renovate-runner"]
+[2026-12-06T11:47:59.186Z]          }
+[2026-12-06T11:47:59.186Z]        }
+[2026-12-06T11:47:59.186Z] DEBUG: Additional file config
+[2026-12-06T11:47:59.186Z]        "config": {}
+[2026-12-06T11:47:59.186Z] DEBUG: CLI config
+[2026-12-06T11:47:59.186Z]        "config": {}
+[2026-12-06T11:47:59.187Z] DEBUG: Env config
+[2026-12-06T11:47:59.187Z]        "config": {
+[2026-12-06T11:47:59.187Z]          "hostRules": [],
+[2026-12-06T11:47:59.187Z]          "token": "***********",
+[2026-12-06T11:47:59.187Z]          "repositories": ["idelsink/ikea-openapi"]
+[2026-12-06T11:47:59.187Z]        }
+[2026-12-06T11:47:59.187Z] DEBUG: Resolved global extends
+[2026-12-06T11:47:59.187Z]        "config": undefined
+[2026-12-06T11:47:59.187Z] DEBUG: Combined config
+[2026-12-06T11:47:59.187Z]        "config": {
+[2026-12-06T11:47:59.187Z]          "platform": "github",
+[2026-12-06T11:47:59.187Z]          "repositoryCache": "enabled",
+[2026-12-06T11:47:59.187Z]          "allowedUnsafeExecutions": ["mise"],
+[2026-12-06T11:47:59.187Z]          "dependencyDashboard": {
+[2026-12-06T11:47:59.187Z]            "footer": "- [ ] <!-- trigger-run --> Trigger a Renovate run - [workflow runs & logs ↗](https://github.com/idelsink/renovate-runner/actions/workflows/renovate.yaml)"
+[2026-12-06T11:47:59.187Z]          },
+[2026-12-06T11:47:59.187Z]          "onboardingConfig": {
+[2026-12-06T11:47:59.187Z]            "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-06T11:47:59.187Z]            "extends": ["github>idelsink/renovate-runner"]
+[2026-12-06T11:47:59.187Z]          },
+[2026-12-06T11:47:59.187Z]          "hostRules": [],
+[2026-12-06T11:47:59.187Z]          "token": "***********",
+[2026-12-06T11:47:59.187Z]          "repositories": ["idelsink/ikea-openapi"]
+[2026-12-06T11:47:59.187Z]        }
+[2026-12-06T11:47:59.187Z] DEBUG: Enabling forkProcessing while in non-autodiscover mode
+[2026-12-06T11:47:59.188Z] DEBUG: Enabling onboardingNoDeps while in non-autodiscover mode
+[2026-12-06T11:47:59.262Z] DEBUG: Found valid git version: 2.56.1
+[2026-12-06T11:47:59.262Z] DEBUG: Containerbase image version is compatible
+[2026-12-06T11:47:59.262Z]        "version": "15.1.2"
+[2026-12-06T11:47:59.262Z] DEBUG: Setting global hostRules
+[2026-12-06T11:47:59.267Z] DEBUG: Using default github endpoint: https://api.github.com/
+[2026-12-06T11:47:59.272Z] DEBUG: hostRules: authentication already set for api.github.com
+[2026-12-06T11:47:59.273Z] DEBUG: Using queue: host=api.github.com, concurrency=16
+[2026-12-06T11:47:59.573Z] DEBUG: Platform config
+[2026-12-06T11:47:59.573Z]        "platformConfig": {
+[2026-12-06T11:47:59.573Z]          "host": {"type": "github", "apiUrl": {}},
+[2026-12-06T11:47:59.573Z]          "isGHApp": true,
+[2026-12-06T11:47:59.573Z]          "userDetails": {
+[2026-12-06T11:47:59.573Z]            "username": "renovate-iws[bot]",
+[2026-12-06T11:47:59.573Z]            "name": "renovate-iws[bot]",
+[2026-12-06T11:47:59.573Z]            "id": 260228940,
+[2026-12-06T11:47:59.573Z]            "email": null
+[2026-12-06T11:47:59.573Z]          }
+[2026-12-06T11:47:59.573Z]        },
+[2026-12-06T11:47:59.573Z]        "renovateUsername": "renovate-iws[bot]"
+[2026-12-06T11:47:59.576Z] DEBUG: Using platform gitAuthor: renovate-iws[bot] <260228940+renovate-iws[bot]@users.noreply.github.com>
+[2026-12-06T11:47:59.577Z] DEBUG: Adding token authentication for api.github.com (hostType=github) to hostRules
+[2026-12-06T11:47:59.578Z] DEBUG: Using baseDir: /tmp/renovate
+[2026-12-06T11:47:59.578Z] DEBUG: Using cacheDir: /tmp/renovate/cache
+[2026-12-06T11:47:59.578Z] DEBUG: Using containerbaseDir: /tmp/renovate/cache/containerbase
+[2026-12-06T11:47:59.579Z] DEBUG: Initializing Renovate internal cache into /tmp/renovate/cache/renovate/renovate-cache-v1
+[2026-12-06T11:47:59.579Z] DEBUG: Commits limit = null
+[2026-12-06T11:47:59.580Z] DEBUG: Setting global hostRules
+[2026-12-06T11:47:59.582Z] DEBUG: Adding token authentication for api.github.com (hostType=github) to hostRules
+[2026-12-06T11:47:59.582Z] DEBUG: validatePresets()
+[2026-12-06T11:47:59.593Z] DEBUG: Reinitializing hostRules for repo
+[2026-12-06T11:47:59.593Z] DEBUG: Clearing hostRules
+[2026-12-06T11:47:59.594Z] DEBUG: Adding token authentication for api.github.com (hostType=github) to hostRules
+[2026-12-06T11:47:59.598Z]  INFO: Repository started (repository=idelsink/ikea-openapi)
+[2026-12-06T11:47:59.598Z]        "renovateVersion": "45.15.3"
+[2026-12-06T11:47:59.601Z] DEBUG: Using localDir: /tmp/renovate/repos/github/idelsink/ikea-openapi (repository=idelsink/ikea-openapi)
+[2026-12-06T11:47:59.601Z] DEBUG: PackageFiles.clear() - Package files deleted (repository=idelsink/ikea-openapi)
+[2026-12-06T11:47:59.601Z] DEBUG: initRepo("idelsink/ikea-openapi") (repository=idelsink/ikea-openapi)
+[2026-12-06T11:47:59.602Z] DEBUG: hostRules: authentication already set for api.github.com (repository=idelsink/ikea-openapi)
+[2026-12-06T11:47:59.602Z] DEBUG: Using queue: host=api.github.com, concurrency=16 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:47:59.986Z] DEBUG: idelsink/ikea-openapi default branch = main (repository=idelsink/ikea-openapi)
+[2026-12-06T11:47:59.987Z] DEBUG: Issues cache: Adding 1 issues to reconcile queue (repository=idelsink/ikea-openapi)
+[2026-12-06T11:47:59.987Z] DEBUG: Using app token for git init (repository=idelsink/ikea-openapi)
+[2026-12-06T11:47:59.988Z] DEBUG: fetchBranchCommits(): url=https://**redacted**@github.com/idelsink/ikea-openapi.git (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.030Z] DEBUG: Repository cache is restored from revision 13 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.030Z] DEBUG: Resetting npmrc (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.030Z] DEBUG: Resetting npmrc (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.031Z] DEBUG: checkOnboarding() (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.031Z] DEBUG: isOnboarded() (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.032Z] DEBUG: findPr(renovate/configure, Configure Renovate, !open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.032Z] DEBUG: PR cache: sync fetch (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.684Z] DEBUG: http cache: saving https://api.github.com/repos/idelsink/ikea-openapi/pulls?per_page=20&state=all&sort=updated&direction=desc&page=1 (etag="f1d9c474c50521d1d57a27e67b47783c7448f3470bdaf6fde18923b680ac3906", lastModified=undefined) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.685Z] DEBUG: PR cache: Filtered 20 PRs to 20 (user=renovate-iws[bot]) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.717Z] DEBUG: PR cache: getPrList success (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.717Z]        "pullsTotal": 37,
+[2026-12-06T11:48:01.717Z]        "requestsTotal": 1,
+[2026-12-06T11:48:01.717Z]        "apiQuotaAffected": true,
+[2026-12-06T11:48:01.717Z]        "durationMs": 685
+[2026-12-06T11:48:01.718Z] DEBUG: findPr(renovate/configure, chore: Configure Renovate, !open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.718Z] DEBUG: Found PR #1 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.718Z] DEBUG: Checking cached config file name (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.906Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/ikea-openapi/contents/renovate.json from 2026-12-05T11:53:20.509Z (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.908Z] DEBUG: Existing config file confirmed (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.908Z] DEBUG: Repository config (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:01.908Z]        "fileName": "renovate.json",
+[2026-12-06T11:48:01.908Z]        "config": {
+[2026-12-06T11:48:01.908Z]          "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-06T11:48:01.908Z]          "extends": ["github>idelsink/renovate-runner"]
+[2026-12-06T11:48:01.908Z]        }
+[2026-12-06T11:48:01.908Z] DEBUG: Repo is onboarded (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:02.084Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/ikea-openapi/contents/renovate.json from 2026-12-06T11:48:01.906Z (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:02.084Z] DEBUG: migrateAndValidate() (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:02.085Z] DEBUG: No config migration necessary (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:02.268Z] DEBUG: http cache: saving https://api.github.com/repos/idelsink/renovate-runner/contents/default.json (etag="c65912036300822bc664541faada5b34870c0acb", lastModified=Sat, 05 Dec 2026 17:06:02 GMT) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:02.274Z] DEBUG: Resolved shallow config, without merging internal presets (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:02.274Z]        "renovateVersion": "45.15.3",
+[2026-12-06T11:48:02.274Z]        "config": {
+[2026-12-06T11:48:02.274Z]          "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-06T11:48:02.274Z]          "schedule": ["before 6am on Monday"],
+[2026-12-06T11:48:02.274Z]          "prConcurrentLimit": 5,
+[2026-12-06T11:48:02.274Z]          "postUpdateOptions": ["npmInstallTwice"],
+[2026-12-06T11:48:02.275Z]          "customManagers": [
+[2026-12-06T11:48:02.275Z]            {
+[2026-12-06T11:48:02.275Z]              "customType": "regex",
+[2026-12-06T11:48:02.275Z]              "description": [
+[2026-12-06T11:48:02.275Z]                "Container image references with digest pinning (registry/image:1.2.3@shaabc123...), annotated with # renovate: or // renovate:. Captures tag as currentValue and sha256 as currentDigest for atomic updates."
+[2026-12-06T11:48:02.275Z]              ],
+[2026-12-06T11:48:02.275Z]              "managerFilePatterns": ["/./"],
+[2026-12-06T11:48:02.275Z]              "matchStrings": [
+[2026-12-06T11:48:02.275Z]                "(?:#|//) renovate: datasource=(?<datasource>.*?)(?: depName=(?<depName>.+?))?(?: packageName=(?<packageName>.+?))?(?: versioning=(?<versioning>.+?))?(?: extractVersion=(?<extractVersion>.+?))?(?: registryUrl=(?<registryUrl>.+?))?\\n\\s*[^=:\\n]+[=:]\\s*[\"']?[^:]+:(?<currentValue>[^\\s@\"']+)@(?<currentDigest>[^\\s\"']+)"
+[2026-12-06T11:48:02.275Z]              ],
+[2026-12-06T11:48:02.275Z]              "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{else}}semver-coerced{{/if}}"
+[2026-12-06T11:48:02.275Z]            },
+[2026-12-06T11:48:02.275Z]            {
+[2026-12-06T11:48:02.275Z]              "customType": "regex",
+[2026-12-06T11:48:02.275Z]              "description": [
+[2026-12-06T11:48:02.275Z]                "Container image references with tag only (no digest), annotated with # renovate: or // renovate:. Matches key-value lines where the value is a registry/path:tag."
+[2026-12-06T11:48:02.275Z]              ],
+[2026-12-06T11:48:02.275Z]              "managerFilePatterns": ["/./"],
+[2026-12-06T11:48:02.275Z]              "matchStrings": [
+[2026-12-06T11:48:02.275Z]                "(?:#|//) renovate: datasource=(?<datasource>.*?)(?: depName=(?<depName>.+?))?(?: packageName=(?<packageName>.+?))?(?: versioning=(?<versioning>.+?))?(?: extractVersion=(?<extractVersion>.+?))?(?: registryUrl=(?<registryUrl>.+?))?\\n\\s*[^=:\\n]+[=:]\\s*[\"']?[^:]+:(?<currentValue>[^\\s@\"']+)(?:[\"'\\s]|$)"
+[2026-12-06T11:48:02.275Z]              ],
+[2026-12-06T11:48:02.275Z]              "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{else}}semver-coerced{{/if}}"
+[2026-12-06T11:48:02.275Z]            },
+[2026-12-06T11:48:02.275Z]            {
+[2026-12-06T11:48:02.275Z]              "customType": "regex",
+[2026-12-06T11:48:02.275Z]              "description": [
+[2026-12-06T11:48:02.275Z]                "Plain version strings annotated with # renovate: or // renovate:. Handles both assignment (KEY=) and key-value (key:) styles for any datasource."
+[2026-12-06T11:48:02.275Z]              ],
+[2026-12-06T11:48:02.275Z]              "managerFilePatterns": ["/./"],
+[2026-12-06T11:48:02.275Z]              "matchStrings": [
+[2026-12-06T11:48:02.275Z]                "(?:#|//) renovate: datasource=(?<datasource>.*?)(?: depName=(?<depName>.+?))?(?: packageName=(?<packageName>.+?))?(?: versioning=(?<versioning>.+?))?(?: extractVersion=(?<extractVersion>.+?))?(?: registryUrl=(?<registryUrl>.+?))?\\n\\s*[^=:\\n]+[=:]\\s*[\"']?(?<currentValue>[^\\s@\"'#:]+)(?:[\"'\\s]|$)"
+[2026-12-06T11:48:02.275Z]              ],
+[2026-12-06T11:48:02.275Z]              "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{else}}semver-coerced{{/if}}"
+[2026-12-06T11:48:02.275Z]            }
+[2026-12-06T11:48:02.275Z]          ],
+[2026-12-06T11:48:02.275Z]          "packageRules": [
+[2026-12-06T11:48:02.275Z]            {
+[2026-12-06T11:48:02.275Z]              "description": [
+[2026-12-06T11:48:02.275Z]                "Ensure github-actions inline comments always use full vX.Y.Z semver tags"
+[2026-12-06T11:48:02.275Z]              ],
+[2026-12-06T11:48:02.275Z]              "matchManagers": ["github-actions"],
+[2026-12-06T11:48:02.275Z]              "matchDepTypes": ["action"],
+[2026-12-06T11:48:02.275Z]              "extractVersion": "^(?<version>v?\\d+\\.\\d+\\.\\d+)$",
+[2026-12-06T11:48:02.275Z]              "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$"
+[2026-12-06T11:48:02.275Z]            },
+[2026-12-06T11:48:02.275Z]            {
+[2026-12-06T11:48:02.275Z]              "description": [
+[2026-12-06T11:48:02.275Z]                "Disable digest pinning for regex manager deps without a currentDigest capture group"
+[2026-12-06T11:48:02.275Z]              ],
+[2026-12-06T11:48:02.275Z]              "matchManagers": ["custom.regex"],
+[2026-12-06T11:48:02.275Z]              "matchUpdateTypes": ["pin", "pinDigest"],
+[2026-12-06T11:48:02.275Z]              "enabled": false
+[2026-12-06T11:48:02.275Z]            },
+[2026-12-06T11:48:02.275Z]            {
+[2026-12-06T11:48:02.275Z]              "description": ["Disable digest pinning for kustomize OCI helmCharts"],
+[2026-12-06T11:48:02.275Z]              "matchManagers": ["kustomize"],
+[2026-12-06T11:48:02.275Z]              "matchDepTypes": ["HelmChart"],
+[2026-12-06T11:48:02.275Z]              "matchUpdateTypes": ["pin", "pinDigest"],
+[2026-12-06T11:48:02.275Z]              "enabled": false
+[2026-12-06T11:48:02.275Z]            }
+[2026-12-06T11:48:02.275Z]          ]
+[2026-12-06T11:48:02.275Z]        },
+[2026-12-06T11:48:02.275Z]        "visitedPresets": {
+[2026-12-06T11:48:02.275Z]          "merged": ["github>idelsink/renovate-runner"],
+[2026-12-06T11:48:02.275Z]          "unmerged": ["config:best-practices"]
+[2026-12-06T11:48:02.275Z]        }
+[2026-12-06T11:48:03.051Z] DEBUG: Found repo ignorePaths (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.051Z]        "ignorePaths": [
+[2026-12-06T11:48:03.051Z]          "**/node_modules/**",
+[2026-12-06T11:48:03.051Z]          "**/bower_components/**",
+[2026-12-06T11:48:03.051Z]          "**/vendor/**",
+[2026-12-06T11:48:03.051Z]          "**/examples/**",
+[2026-12-06T11:48:03.051Z]          "**/__tests__/**",
+[2026-12-06T11:48:03.051Z]          "**/test/**",
+[2026-12-06T11:48:03.051Z]          "**/tests/**",
+[2026-12-06T11:48:03.051Z]          "**/__fixtures__/**",
+[2026-12-06T11:48:03.051Z]          "**/.mise/locks/**",
+[2026-12-06T11:48:03.051Z]          "**/.config/mise/locks/**"
+[2026-12-06T11:48:03.051Z]        ]
+[2026-12-06T11:48:03.066Z] DEBUG: No vulnerability alerts enabled for repo (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.066Z] DEBUG: No vulnerability alerts found (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.067Z] DEBUG: findIssue(Dependency Dashboard) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.067Z] DEBUG: Issues cache: Done reconciling by iterating over all items (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.067Z] DEBUG: Issues cache: synced (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.068Z] DEBUG: Found issue 2 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.402Z] DEBUG: http cache: saving https://api.github.com/repos/idelsink/ikea-openapi/issues/2 (etag=W/"1156576454521af7e7fb2dc4aecdc5862ea9d601bf398d30d7d3ea5a8dd65811", lastModified=Sun, 06 Dec 2026 11:47:32 GMT) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.402Z] DEBUG: Issues cache: Updating issue 2 in cache (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.403Z] DEBUG: No baseBranches (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.403Z] DEBUG: extract() (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.491Z] DEBUG: Cached extract for sha=2b5803210da191ae3b12bc8832f9ac78c23e7260 is valid and can be used (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.491Z]  INFO: Dependency extraction complete (repository=idelsink/ikea-openapi, baseBranch=main)
+[2026-12-06T11:48:03.491Z]        "stats": {
+[2026-12-06T11:48:03.491Z]          "managers": {
+[2026-12-06T11:48:03.491Z]            "github-actions": {"fileCount": 3, "depCount": 17},
+[2026-12-06T11:48:03.491Z]            "mise": {"fileCount": 1, "depCount": 11},
+[2026-12-06T11:48:03.491Z]            "renovate-config": {"fileCount": 1, "depCount": 1}
+[2026-12-06T11:48:03.491Z]          },
+[2026-12-06T11:48:03.491Z]          "total": {"fileCount": 5, "depCount": 29}
+[2026-12-06T11:48:03.491Z]        }
+[2026-12-06T11:48:03.573Z] DEBUG: hostRules: no authentication for registry.npmjs.org (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.573Z] DEBUG: Using queue: host=registry.npmjs.org, concurrency=999 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.578Z] DEBUG: hostRules: no authentication for pypi.org (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.578Z] DEBUG: Using queue: host=pypi.org, concurrency=16 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.586Z] DEBUG: hostRules: no authentication for nodejs.org (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.586Z] DEBUG: Using queue: host=nodejs.org, concurrency=16 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:03.867Z] DEBUG: http cache: saving https://registry.npmjs.org/@redocly%2Fcli (etag=W/"152a0ecb72ddc2e1e29e8405274f6120", lastModified=Fri, 04 Dec 2026 10:56:56 GMT) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:04.148Z] DEBUG: http cache: saving https://registry.npmjs.org/@quobix%2Fvacuum (etag=W/"d9e8f0037f511ac350bcc01ab79eb08c", lastModified=Wed, 25 Nov 2026 15:21:05 GMT) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:08.854Z]  INFO: GitHub GraphQL datasource: skipping empty item (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:08.854Z]        "packageName": "python/cpython",
+[2026-12-06T11:48:08.854Z]        "baseUrl": "https://api.github.com/"
+[2026-12-06T11:48:09.503Z] DEBUG: PackageFiles.add() - Package file saved for base branch (repository=idelsink/ikea-openapi, baseBranch=main)
+[2026-12-06T11:48:09.503Z] DEBUG: Package releases lookups complete (repository=idelsink/ikea-openapi, baseBranch=main)
+[2026-12-06T11:48:09.504Z] DEBUG: Repository libYears (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.505Z]        "libYears": {
+[2026-12-06T11:48:09.505Z]          "managers": {
+[2026-12-06T11:48:09.505Z]            "github-actions": 0.20104832572298326,
+[2026-12-06T11:48:09.505Z]            "mise": 1.772825577308473,
+[2026-12-06T11:48:09.505Z]            "renovate-config": 0
+[2026-12-06T11:48:09.505Z]          },
+[2026-12-06T11:48:09.505Z]          "total": 1.9738739030314563
+[2026-12-06T11:48:09.505Z]        },
+[2026-12-06T11:48:09.505Z]        "dependencyStatus": {"outdated": 8, "total": 20}
+[2026-12-06T11:48:09.505Z] DEBUG: branchifyUpgrades (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.731Z] DEBUG: Skipping lock file maintenance of mise.toml: no lock file (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.733Z] DEBUG: detectSemanticCommits() (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.733Z] DEBUG: semanticCommits: returning "enabled" from cache (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.736Z] DEBUG: 13 flattened updates found: jdx/mise-action, jdx/mise, jdx/mise-action, jdx/mise, jdx/mise-action, jdx/mise, npm:@redocly/cli, pipx:schemathesis, node, node, pipx, yq, npm:@quobix/vacuum (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.737Z] DEBUG: Returning 9 branch(es) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.738Z] DEBUG: Branch is not pending, removing pending upgrades (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-action-5.x)
+[2026-12-06T11:48:09.745Z] DEBUG: Branch is not pending, removing pending upgrades (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:09.750Z] DEBUG: Branch is not pending, removing pending upgrades (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:09.753Z] DEBUG: Branch is not pending, removing pending upgrades (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:09.755Z] DEBUG: Branch is not pending, removing pending upgrades (repository=idelsink/ikea-openapi, branch=renovate/node-24.x)
+[2026-12-06T11:48:09.758Z] DEBUG: Branch is not pending, removing pending upgrades (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:09.761Z] DEBUG: Branch is not pending, removing pending upgrades (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:09.764Z] DEBUG: Branch is not pending, removing pending upgrades (repository=idelsink/ikea-openapi, branch=renovate/yq-4.x)
+[2026-12-06T11:48:09.766Z] DEBUG: Branch is not pending, removing pending upgrades (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:09.769Z] DEBUG: config.repoIsOnboarded=true (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.777Z] DEBUG: packageFiles with updates (repository=idelsink/ikea-openapi, baseBranch=main)
+[2026-12-06T11:48:09.777Z]        "config": {
+[2026-12-06T11:48:09.777Z]          "github-actions": [
+[2026-12-06T11:48:09.777Z]            {
+[2026-12-06T11:48:09.777Z]              "deps": [
+[2026-12-06T11:48:09.777Z]                {
+[2026-12-06T11:48:09.777Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-06T11:48:09.777Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-06T11:48:09.777Z]                  "currentDigest": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+[2026-12-06T11:48:09.777Z]                  "currentValue": "v7.0.1",
+[2026-12-06T11:48:09.777Z]                  "datasource": "github-tags",
+[2026-12-06T11:48:09.777Z]                  "depName": "actions/checkout",
+[2026-12-06T11:48:09.777Z]                  "depType": "action",
+[2026-12-06T11:48:09.777Z]                  "packageName": "actions/checkout",
+[2026-12-06T11:48:09.777Z]                  "replaceString": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1",
+[2026-12-06T11:48:09.777Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-06T11:48:09.777Z]                  "updates": [],
+[2026-12-06T11:48:09.777Z]                  "warnings": [],
+[2026-12-06T11:48:09.777Z]                  "sourceUrl": "https://github.com/actions/checkout",
+[2026-12-06T11:48:09.777Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.777Z]                  "currentVersion": "v7.0.1",
+[2026-12-06T11:48:09.777Z]                  "currentVersionTimestamp": "2026-07-20T15:10:05.000Z",
+[2026-12-06T11:48:09.777Z]                  "currentVersionAgeInDays": 138,
+[2026-12-06T11:48:09.777Z]                  "fixedVersion": "v7.0.1"
+[2026-12-06T11:48:09.777Z]                },
+[2026-12-06T11:48:09.777Z]                {
+[2026-12-06T11:48:09.777Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-06T11:48:09.777Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-06T11:48:09.777Z]                  "currentDigest": "45bfe0192ca1faeb007ade9deae92b16b8254a0d",
+[2026-12-06T11:48:09.777Z]                  "currentValue": "v6.0.0",
+[2026-12-06T11:48:09.777Z]                  "datasource": "github-tags",
+[2026-12-06T11:48:09.777Z]                  "depName": "actions/configure-pages",
+[2026-12-06T11:48:09.777Z]                  "depType": "action",
+[2026-12-06T11:48:09.777Z]                  "packageName": "actions/configure-pages",
+[2026-12-06T11:48:09.777Z]                  "replaceString": "actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0",
+[2026-12-06T11:48:09.777Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-06T11:48:09.777Z]                  "updates": [],
+[2026-12-06T11:48:09.777Z]                  "warnings": [],
+[2026-12-06T11:48:09.777Z]                  "sourceUrl": "https://github.com/actions/configure-pages",
+[2026-12-06T11:48:09.777Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.777Z]                  "mostRecentTimestamp": "2026-03-25T17:00:49.000Z",
+[2026-12-06T11:48:09.777Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.777Z]                  "currentVersion": "v6.0.0",
+[2026-12-06T11:48:09.777Z]                  "currentVersionTimestamp": "2026-03-25T17:00:49.000Z",
+[2026-12-06T11:48:09.777Z]                  "currentVersionAgeInDays": 255,
+[2026-12-06T11:48:09.777Z]                  "fixedVersion": "v6.0.0"
+[2026-12-06T11:48:09.777Z]                },
+[2026-12-06T11:48:09.777Z]                {
+[2026-12-06T11:48:09.777Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-06T11:48:09.777Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-06T11:48:09.777Z]                  "currentDigest": "6be3c7ed4c21d4f76b208d351d95aac273ebb76d",
+[2026-12-06T11:48:09.777Z]                  "currentValue": "v5.2.4",
+[2026-12-06T11:48:09.777Z]                  "datasource": "github-tags",
+[2026-12-06T11:48:09.777Z]                  "depName": "jdx/mise-action",
+[2026-12-06T11:48:09.777Z]                  "depType": "action",
+[2026-12-06T11:48:09.777Z]                  "packageName": "jdx/mise-action",
+[2026-12-06T11:48:09.778Z]                  "replaceString": "jdx/mise-action@6be3c7ed4c21d4f76b208d351d95aac273ebb76d # v5.2.4",
+[2026-12-06T11:48:09.778Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-06T11:48:09.778Z]                  "updates": [
+[2026-12-06T11:48:09.778Z]                    {
+[2026-12-06T11:48:09.778Z]                      "bucket": "non-major",
+[2026-12-06T11:48:09.778Z]                      "newVersion": "v5.5.0",
+[2026-12-06T11:48:09.778Z]                      "newValue": "v5.5.0",
+[2026-12-06T11:48:09.778Z]                      "newDigest": "7e2b3c3d1450331892809a84e22e30e3f52c1e92",
+[2026-12-06T11:48:09.778Z]                      "releaseTimestamp": "2026-12-01T18:24:14.000Z",
+[2026-12-06T11:48:09.778Z]                      "newVersionAgeInDays": 4,
+[2026-12-06T11:48:09.778Z]                      "newMajor": 5,
+[2026-12-06T11:48:09.778Z]                      "newMinor": 5,
+[2026-12-06T11:48:09.778Z]                      "newPatch": 0,
+[2026-12-06T11:48:09.778Z]                      "updateType": "minor",
+[2026-12-06T11:48:09.778Z]                      "isBreaking": false,
+[2026-12-06T11:48:09.778Z]                      "libYears": 0.09683758244545916,
+[2026-12-06T11:48:09.778Z]                      "branchName": "renovate/jdx-mise-action-5.x"
+[2026-12-06T11:48:09.778Z]                    }
+[2026-12-06T11:48:09.778Z]                  ],
+[2026-12-06T11:48:09.778Z]                  "warnings": [],
+[2026-12-06T11:48:09.778Z]                  "sourceUrl": "https://github.com/jdx/mise-action",
+[2026-12-06T11:48:09.778Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.778Z]                  "mostRecentTimestamp": "2026-12-01T18:24:14.000Z",
+[2026-12-06T11:48:09.778Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.778Z]                  "currentVersion": "v5.2.4",
+[2026-12-06T11:48:09.778Z]                  "currentVersionTimestamp": "2026-10-27T10:06:24.000Z",
+[2026-12-06T11:48:09.778Z]                  "currentVersionAgeInDays": 40,
+[2026-12-06T11:48:09.778Z]                  "isSingleVersion": true,
+[2026-12-06T11:48:09.778Z]                  "fixedVersion": "v5.2.4"
+[2026-12-06T11:48:09.778Z]                },
+[2026-12-06T11:48:09.778Z]                {
+[2026-12-06T11:48:09.778Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-06T11:48:09.778Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-06T11:48:09.778Z]                  "currentDigest": "fc324d3547104276b827a68afc52ff2a11cc49c9",
+[2026-12-06T11:48:09.778Z]                  "currentValue": "v5.0.0",
+[2026-12-06T11:48:09.778Z]                  "datasource": "github-tags",
+[2026-12-06T11:48:09.778Z]                  "depName": "actions/upload-pages-artifact",
+[2026-12-06T11:48:09.778Z]                  "depType": "action",
+[2026-12-06T11:48:09.778Z]                  "packageName": "actions/upload-pages-artifact",
+[2026-12-06T11:48:09.778Z]                  "replaceString": "actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0",
+[2026-12-06T11:48:09.778Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-06T11:48:09.778Z]                  "updates": [],
+[2026-12-06T11:48:09.778Z]                  "warnings": [],
+[2026-12-06T11:48:09.778Z]                  "sourceUrl": "https://github.com/actions/upload-pages-artifact",
+[2026-12-06T11:48:09.778Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.778Z]                  "mostRecentTimestamp": "2026-04-10T18:22:59.000Z",
+[2026-12-06T11:48:09.778Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.778Z]                  "currentVersion": "v5.0.0",
+[2026-12-06T11:48:09.778Z]                  "currentVersionTimestamp": "2026-04-10T18:22:59.000Z",
+[2026-12-06T11:48:09.778Z]                  "currentVersionAgeInDays": 239,
+[2026-12-06T11:48:09.778Z]                  "fixedVersion": "v5.0.0"
+[2026-12-06T11:48:09.778Z]                },
+[2026-12-06T11:48:09.778Z]                {
+[2026-12-06T11:48:09.778Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-06T11:48:09.778Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-06T11:48:09.778Z]                  "currentDigest": "368f82528645a54fb793d4d04e342629a3f51346",
+[2026-12-06T11:48:09.778Z]                  "currentValue": "v5.0.1",
+[2026-12-06T11:48:09.778Z]                  "datasource": "github-tags",
+[2026-12-06T11:48:09.778Z]                  "depName": "actions/deploy-pages",
+[2026-12-06T11:48:09.778Z]                  "depType": "action",
+[2026-12-06T11:48:09.778Z]                  "packageName": "actions/deploy-pages",
+[2026-12-06T11:48:09.778Z]                  "replaceString": "actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1",
+[2026-12-06T11:48:09.778Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-06T11:48:09.778Z]                  "updates": [],
+[2026-12-06T11:48:09.778Z]                  "warnings": [],
+[2026-12-06T11:48:09.778Z]                  "sourceUrl": "https://github.com/actions/deploy-pages",
+[2026-12-06T11:48:09.778Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.778Z]                  "currentVersion": "v5.0.1",
+[2026-12-06T11:48:09.778Z]                  "currentVersionTimestamp": "2026-09-01T21:31:19.000Z",
+[2026-12-06T11:48:09.778Z]                  "currentVersionAgeInDays": 95,
+[2026-12-06T11:48:09.779Z]                  "fixedVersion": "v5.0.1"
+[2026-12-06T11:48:09.779Z]                },
+[2026-12-06T11:48:09.779Z]                {
+[2026-12-06T11:48:09.779Z]                  "autoReplaceStringTemplate": "{{depName}}-{{newValue}}",
+[2026-12-06T11:48:09.779Z]                  "currentValue": "latest",
+[2026-12-06T11:48:09.779Z]                  "datasource": "github-runners",
+[2026-12-06T11:48:09.779Z]                  "depName": "ubuntu",
+[2026-12-06T11:48:09.779Z]                  "depType": "github-runner",
+[2026-12-06T11:48:09.779Z]                  "packageName": "ubuntu",
+[2026-12-06T11:48:09.779Z]                  "replaceString": "ubuntu-latest",
+[2026-12-06T11:48:09.779Z]                  "skipReason": "invalid-version",
+[2026-12-06T11:48:09.779Z]                  "updates": []
+[2026-12-06T11:48:09.779Z]                },
+[2026-12-06T11:48:09.779Z]                {
+[2026-12-06T11:48:09.779Z]                  "currentValue": "2026.10.23",
+[2026-12-06T11:48:09.779Z]                  "datasource": "github-release-attachments",
+[2026-12-06T11:48:09.779Z]                  "depName": "jdx/mise",
+[2026-12-06T11:48:09.779Z]                  "depType": "uses-with",
+[2026-12-06T11:48:09.779Z]                  "packageName": "jdx/mise",
+[2026-12-06T11:48:09.779Z]                  "updates": [
+[2026-12-06T11:48:09.779Z]                    {
+[2026-12-06T11:48:09.779Z]                      "bucket": "non-major",
+[2026-12-06T11:48:09.779Z]                      "newVersion": "v2026.12.4",
+[2026-12-06T11:48:09.779Z]                      "newValue": "2026.12.4",
+[2026-12-06T11:48:09.779Z]                      "releaseTimestamp": "2026-12-06T11:05:15.000Z",
+[2026-12-06T11:48:09.779Z]                      "newVersionAgeInDays": 0,
+[2026-12-06T11:48:09.779Z]                      "newMajor": 2026,
+[2026-12-06T11:48:09.779Z]                      "newMinor": 12,
+[2026-12-06T11:48:09.779Z]                      "newPatch": 4,
+[2026-12-06T11:48:09.779Z]                      "updateType": "minor",
+[2026-12-06T11:48:09.779Z]                      "isBreaking": false,
+[2026-12-06T11:48:09.779Z]                      "libYears": 0.1042107432775241,
+[2026-12-06T11:48:09.779Z]                      "branchName": "renovate/jdx-mise-2026.x"
+[2026-12-06T11:48:09.779Z]                    }
+[2026-12-06T11:48:09.779Z]                  ],
+[2026-12-06T11:48:09.779Z]                  "versioning": "semver-coerced",
+[2026-12-06T11:48:09.779Z]                  "warnings": [],
+[2026-12-06T11:48:09.779Z]                  "sourceUrl": "https://github.com/jdx/mise",
+[2026-12-06T11:48:09.779Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.779Z]                  "mostRecentTimestamp": "2026-12-06T11:05:15.000Z",
+[2026-12-06T11:48:09.779Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.779Z]                  "currentVersion": "v2026.10.23",
+[2026-12-06T11:48:09.779Z]                  "currentVersionTimestamp": "2026-10-29T10:12:05.000Z",
+[2026-12-06T11:48:09.779Z]                  "currentVersionAgeInDays": 38,
+[2026-12-06T11:48:09.779Z]                  "isSingleVersion": true,
+[2026-12-06T11:48:09.779Z]                  "fixedVersion": "2026.10.23"
+[2026-12-06T11:48:09.779Z]                },
+[2026-12-06T11:48:09.779Z]                {
+[2026-12-06T11:48:09.779Z]                  "autoReplaceStringTemplate": "{{depName}}-{{newValue}}",
+[2026-12-06T11:48:09.779Z]                  "currentValue": "latest",
+[2026-12-06T11:48:09.779Z]                  "datasource": "github-runners",
+[2026-12-06T11:48:09.779Z]                  "depName": "ubuntu",
+[2026-12-06T11:48:09.779Z]                  "depType": "github-runner",
+[2026-12-06T11:48:09.779Z]                  "packageName": "ubuntu",
+[2026-12-06T11:48:09.780Z]                  "replaceString": "ubuntu-latest",
+[2026-12-06T11:48:09.780Z]                  "skipReason": "invalid-version",
+[2026-12-06T11:48:09.780Z]                  "updates": []
+[2026-12-06T11:48:09.780Z]                }
+[2026-12-06T11:48:09.780Z]              ],
+[2026-12-06T11:48:09.780Z]              "packageFile": ".github/workflows/deploy-pages.yaml"
+[2026-12-06T11:48:09.780Z]            },
+[2026-12-06T11:48:09.780Z]            {
+[2026-12-06T11:48:09.780Z]              "deps": [
+[2026-12-06T11:48:09.780Z]                {
+[2026-12-06T11:48:09.780Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-06T11:48:09.780Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-06T11:48:09.780Z]                  "currentDigest": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+[2026-12-06T11:48:09.780Z]                  "currentValue": "v7.0.1",
+[2026-12-06T11:48:09.780Z]                  "datasource": "github-tags",
+[2026-12-06T11:48:09.780Z]                  "depName": "actions/checkout",
+[2026-12-06T11:48:09.780Z]                  "depType": "action",
+[2026-12-06T11:48:09.780Z]                  "packageName": "actions/checkout",
+[2026-12-06T11:48:09.780Z]                  "replaceString": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1",
+[2026-12-06T11:48:09.780Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-06T11:48:09.780Z]                  "updates": [],
+[2026-12-06T11:48:09.780Z]                  "warnings": [],
+[2026-12-06T11:48:09.780Z]                  "sourceUrl": "https://github.com/actions/checkout",
+[2026-12-06T11:48:09.780Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.780Z]                  "currentVersion": "v7.0.1",
+[2026-12-06T11:48:09.780Z]                  "currentVersionTimestamp": "2026-07-20T15:10:05.000Z",
+[2026-12-06T11:48:09.780Z]                  "currentVersionAgeInDays": 138,
+[2026-12-06T11:48:09.780Z]                  "fixedVersion": "v7.0.1"
+[2026-12-06T11:48:09.780Z]                },
+[2026-12-06T11:48:09.780Z]                {
+[2026-12-06T11:48:09.780Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-06T11:48:09.780Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-06T11:48:09.780Z]                  "currentDigest": "6be3c7ed4c21d4f76b208d351d95aac273ebb76d",
+[2026-12-06T11:48:09.780Z]                  "currentValue": "v5.2.4",
+[2026-12-06T11:48:09.780Z]                  "datasource": "github-tags",
+[2026-12-06T11:48:09.780Z]                  "depName": "jdx/mise-action",
+[2026-12-06T11:48:09.780Z]                  "depType": "action",
+[2026-12-06T11:48:09.780Z]                  "packageName": "jdx/mise-action",
+[2026-12-06T11:48:09.780Z]                  "replaceString": "jdx/mise-action@6be3c7ed4c21d4f76b208d351d95aac273ebb76d # v5.2.4",
+[2026-12-06T11:48:09.780Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-06T11:48:09.780Z]                  "updates": [
+[2026-12-06T11:48:09.780Z]                    {
+[2026-12-06T11:48:09.780Z]                      "bucket": "non-major",
+[2026-12-06T11:48:09.780Z]                      "newVersion": "v5.5.0",
+[2026-12-06T11:48:09.780Z]                      "newValue": "v5.5.0",
+[2026-12-06T11:48:09.780Z]                      "newDigest": "7e2b3c3d1450331892809a84e22e30e3f52c1e92",
+[2026-12-06T11:48:09.780Z]                      "releaseTimestamp": "2026-12-01T18:24:14.000Z",
+[2026-12-06T11:48:09.780Z]                      "newVersionAgeInDays": 4,
+[2026-12-06T11:48:09.780Z]                      "newMajor": 5,
+[2026-12-06T11:48:09.780Z]                      "newMinor": 5,
+[2026-12-06T11:48:09.780Z]                      "newPatch": 0,
+[2026-12-06T11:48:09.780Z]                      "updateType": "minor",
+[2026-12-06T11:48:09.780Z]                      "isBreaking": false,
+[2026-12-06T11:48:09.780Z]                      "libYears": 0.09683758244545916,
+[2026-12-06T11:48:09.780Z]                      "branchName": "renovate/jdx-mise-action-5.x"
+[2026-12-06T11:48:09.780Z]                    }
+[2026-12-06T11:48:09.780Z]                  ],
+[2026-12-06T11:48:09.780Z]                  "warnings": [],
+[2026-12-06T11:48:09.780Z]                  "sourceUrl": "https://github.com/jdx/mise-action",
+[2026-12-06T11:48:09.780Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.780Z]                  "mostRecentTimestamp": "2026-12-01T18:24:14.000Z",
+[2026-12-06T11:48:09.780Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.780Z]                  "currentVersion": "v5.2.4",
+[2026-12-06T11:48:09.780Z]                  "currentVersionTimestamp": "2026-10-27T10:06:24.000Z",
+[2026-12-06T11:48:09.780Z]                  "currentVersionAgeInDays": 40,
+[2026-12-06T11:48:09.780Z]                  "isSingleVersion": true,
+[2026-12-06T11:48:09.780Z]                  "fixedVersion": "v5.2.4"
+[2026-12-06T11:48:09.780Z]                },
+[2026-12-06T11:48:09.780Z]                {
+[2026-12-06T11:48:09.780Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-06T11:48:09.780Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-06T11:48:09.780Z]                  "currentDigest": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+[2026-12-06T11:48:09.780Z]                  "currentValue": "v7.0.2",
+[2026-12-06T11:48:09.780Z]                  "datasource": "github-tags",
+[2026-12-06T11:48:09.780Z]                  "depName": "actions/upload-artifact",
+[2026-12-06T11:48:09.780Z]                  "depType": "action",
+[2026-12-06T11:48:09.780Z]                  "packageName": "actions/upload-artifact",
+[2026-12-06T11:48:09.780Z]                  "replaceString": "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2",
+[2026-12-06T11:48:09.780Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-06T11:48:09.780Z]                  "updates": [],
+[2026-12-06T11:48:09.780Z]                  "warnings": [],
+[2026-12-06T11:48:09.780Z]                  "sourceUrl": "https://github.com/actions/upload-artifact",
+[2026-12-06T11:48:09.780Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.780Z]                  "currentVersion": "v7.0.2",
+[2026-12-06T11:48:09.781Z]                  "currentVersionTimestamp": "2026-10-07T10:08:14.000Z",
+[2026-12-06T11:48:09.781Z]                  "currentVersionAgeInDays": 60,
+[2026-12-06T11:48:09.781Z]                  "fixedVersion": "v7.0.2"
+[2026-12-06T11:48:09.781Z]                },
+[2026-12-06T11:48:09.781Z]                {
+[2026-12-06T11:48:09.781Z]                  "autoReplaceStringTemplate": "{{depName}}-{{newValue}}",
+[2026-12-06T11:48:09.781Z]                  "currentValue": "latest",
+[2026-12-06T11:48:09.781Z]                  "datasource": "github-runners",
+[2026-12-06T11:48:09.781Z]                  "depName": "ubuntu",
+[2026-12-06T11:48:09.781Z]                  "depType": "github-runner",
+[2026-12-06T11:48:09.781Z]                  "packageName": "ubuntu",
+[2026-12-06T11:48:09.781Z]                  "replaceString": "ubuntu-latest",
+[2026-12-06T11:48:09.781Z]                  "skipReason": "invalid-version",
+[2026-12-06T11:48:09.781Z]                  "updates": []
+[2026-12-06T11:48:09.781Z]                },
+[2026-12-06T11:48:09.781Z]                {
+[2026-12-06T11:48:09.781Z]                  "currentValue": "2026.10.23",
+[2026-12-06T11:48:09.781Z]                  "datasource": "github-release-attachments",
+[2026-12-06T11:48:09.781Z]                  "depName": "jdx/mise",
+[2026-12-06T11:48:09.781Z]                  "depType": "uses-with",
+[2026-12-06T11:48:09.781Z]                  "packageName": "jdx/mise",
+[2026-12-06T11:48:09.781Z]                  "updates": [
+[2026-12-06T11:48:09.781Z]                    {
+[2026-12-06T11:48:09.781Z]                      "bucket": "non-major",
+[2026-12-06T11:48:09.781Z]                      "newVersion": "v2026.12.4",
+[2026-12-06T11:48:09.781Z]                      "newValue": "2026.12.4",
+[2026-12-06T11:48:09.781Z]                      "releaseTimestamp": "2026-12-06T11:05:15.000Z",
+[2026-12-06T11:48:09.781Z]                      "newVersionAgeInDays": 0,
+[2026-12-06T11:48:09.781Z]                      "newMajor": 2026,
+[2026-12-06T11:48:09.781Z]                      "newMinor": 12,
+[2026-12-06T11:48:09.781Z]                      "newPatch": 4,
+[2026-12-06T11:48:09.781Z]                      "updateType": "minor",
+[2026-12-06T11:48:09.781Z]                      "isBreaking": false,
+[2026-12-06T11:48:09.781Z]                      "libYears": 0.1042107432775241,
+[2026-12-06T11:48:09.781Z]                      "branchName": "renovate/jdx-mise-2026.x"
+[2026-12-06T11:48:09.781Z]                    }
+[2026-12-06T11:48:09.781Z]                  ],
+[2026-12-06T11:48:09.781Z]                  "versioning": "semver-coerced",
+[2026-12-06T11:48:09.781Z]                  "warnings": [],
+[2026-12-06T11:48:09.781Z]                  "sourceUrl": "https://github.com/jdx/mise",
+[2026-12-06T11:48:09.781Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.781Z]                  "mostRecentTimestamp": "2026-12-06T11:05:15.000Z",
+[2026-12-06T11:48:09.781Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.781Z]                  "currentVersion": "v2026.10.23",
+[2026-12-06T11:48:09.781Z]                  "currentVersionTimestamp": "2026-10-29T10:12:05.000Z",
+[2026-12-06T11:48:09.781Z]                  "currentVersionAgeInDays": 38,
+[2026-12-06T11:48:09.781Z]                  "isSingleVersion": true,
+[2026-12-06T11:48:09.781Z]                  "fixedVersion": "2026.10.23"
+[2026-12-06T11:48:09.781Z]                }
+[2026-12-06T11:48:09.781Z]              ],
+[2026-12-06T11:48:09.781Z]              "packageFile": ".github/workflows/scheduled-test.yaml"
+[2026-12-06T11:48:09.781Z]            },
+[2026-12-06T11:48:09.781Z]            {
+[2026-12-06T11:48:09.781Z]              "deps": [
+[2026-12-06T11:48:09.781Z]                {
+[2026-12-06T11:48:09.781Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-06T11:48:09.781Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-06T11:48:09.781Z]                  "currentDigest": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+[2026-12-06T11:48:09.781Z]                  "currentValue": "v7.0.1",
+[2026-12-06T11:48:09.781Z]                  "datasource": "github-tags",
+[2026-12-06T11:48:09.781Z]                  "depName": "actions/checkout",
+[2026-12-06T11:48:09.781Z]                  "depType": "action",
+[2026-12-06T11:48:09.781Z]                  "packageName": "actions/checkout",
+[2026-12-06T11:48:09.781Z]                  "replaceString": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1",
+[2026-12-06T11:48:09.781Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-06T11:48:09.781Z]                  "updates": [],
+[2026-12-06T11:48:09.781Z]                  "warnings": [],
+[2026-12-06T11:48:09.781Z]                  "sourceUrl": "https://github.com/actions/checkout",
+[2026-12-06T11:48:09.781Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.781Z]                  "currentVersion": "v7.0.1",
+[2026-12-06T11:48:09.781Z]                  "currentVersionTimestamp": "2026-07-20T15:10:05.000Z",
+[2026-12-06T11:48:09.781Z]                  "currentVersionAgeInDays": 138,
+[2026-12-06T11:48:09.781Z]                  "fixedVersion": "v7.0.1"
+[2026-12-06T11:48:09.782Z]                },
+[2026-12-06T11:48:09.782Z]                {
+[2026-12-06T11:48:09.782Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-06T11:48:09.782Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-06T11:48:09.782Z]                  "currentDigest": "6be3c7ed4c21d4f76b208d351d95aac273ebb76d",
+[2026-12-06T11:48:09.782Z]                  "currentValue": "v5.2.4",
+[2026-12-06T11:48:09.782Z]                  "datasource": "github-tags",
+[2026-12-06T11:48:09.782Z]                  "depName": "jdx/mise-action",
+[2026-12-06T11:48:09.782Z]                  "depType": "action",
+[2026-12-06T11:48:09.782Z]                  "packageName": "jdx/mise-action",
+[2026-12-06T11:48:09.782Z]                  "replaceString": "jdx/mise-action@6be3c7ed4c21d4f76b208d351d95aac273ebb76d # v5.2.4",
+[2026-12-06T11:48:09.782Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-06T11:48:09.782Z]                  "updates": [
+[2026-12-06T11:48:09.782Z]                    {
+[2026-12-06T11:48:09.782Z]                      "bucket": "non-major",
+[2026-12-06T11:48:09.782Z]                      "newVersion": "v5.5.0",
+[2026-12-06T11:48:09.782Z]                      "newValue": "v5.5.0",
+[2026-12-06T11:48:09.782Z]                      "newDigest": "7e2b3c3d1450331892809a84e22e30e3f52c1e92",
+[2026-12-06T11:48:09.782Z]                      "releaseTimestamp": "2026-12-01T18:24:14.000Z",
+[2026-12-06T11:48:09.782Z]                      "newVersionAgeInDays": 4,
+[2026-12-06T11:48:09.782Z]                      "newMajor": 5,
+[2026-12-06T11:48:09.782Z]                      "newMinor": 5,
+[2026-12-06T11:48:09.782Z]                      "newPatch": 0,
+[2026-12-06T11:48:09.782Z]                      "updateType": "minor",
+[2026-12-06T11:48:09.782Z]                      "isBreaking": false,
+[2026-12-06T11:48:09.782Z]                      "libYears": 0.09683758244545916,
+[2026-12-06T11:48:09.782Z]                      "branchName": "renovate/jdx-mise-action-5.x"
+[2026-12-06T11:48:09.782Z]                    }
+[2026-12-06T11:48:09.782Z]                  ],
+[2026-12-06T11:48:09.782Z]                  "warnings": [],
+[2026-12-06T11:48:09.782Z]                  "sourceUrl": "https://github.com/jdx/mise-action",
+[2026-12-06T11:48:09.782Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.782Z]                  "mostRecentTimestamp": "2026-12-01T18:24:14.000Z",
+[2026-12-06T11:48:09.782Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.782Z]                  "currentVersion": "v5.2.4",
+[2026-12-06T11:48:09.782Z]                  "currentVersionTimestamp": "2026-10-27T10:06:24.000Z",
+[2026-12-06T11:48:09.782Z]                  "currentVersionAgeInDays": 40,
+[2026-12-06T11:48:09.782Z]                  "isSingleVersion": true,
+[2026-12-06T11:48:09.782Z]                  "fixedVersion": "v5.2.4"
+[2026-12-06T11:48:09.782Z]                },
+[2026-12-06T11:48:09.782Z]                {
+[2026-12-06T11:48:09.782Z]                  "autoReplaceStringTemplate": "{{depName}}-{{newValue}}",
+[2026-12-06T11:48:09.782Z]                  "currentValue": "latest",
+[2026-12-06T11:48:09.782Z]                  "datasource": "github-runners",
+[2026-12-06T11:48:09.782Z]                  "depName": "ubuntu",
+[2026-12-06T11:48:09.782Z]                  "depType": "github-runner",
+[2026-12-06T11:48:09.782Z]                  "packageName": "ubuntu",
+[2026-12-06T11:48:09.782Z]                  "replaceString": "ubuntu-latest",
+[2026-12-06T11:48:09.782Z]                  "skipReason": "invalid-version",
+[2026-12-06T11:48:09.782Z]                  "updates": []
+[2026-12-06T11:48:09.782Z]                },
+[2026-12-06T11:48:09.782Z]                {
+[2026-12-06T11:48:09.782Z]                  "currentValue": "2026.10.23",
+[2026-12-06T11:48:09.782Z]                  "datasource": "github-release-attachments",
+[2026-12-06T11:48:09.782Z]                  "depName": "jdx/mise",
+[2026-12-06T11:48:09.782Z]                  "depType": "uses-with",
+[2026-12-06T11:48:09.782Z]                  "packageName": "jdx/mise",
+[2026-12-06T11:48:09.782Z]                  "updates": [
+[2026-12-06T11:48:09.782Z]                    {
+[2026-12-06T11:48:09.782Z]                      "bucket": "non-major",
+[2026-12-06T11:48:09.782Z]                      "newVersion": "v2026.12.4",
+[2026-12-06T11:48:09.782Z]                      "newValue": "2026.12.4",
+[2026-12-06T11:48:09.782Z]                      "releaseTimestamp": "2026-12-06T11:05:15.000Z",
+[2026-12-06T11:48:09.782Z]                      "newVersionAgeInDays": 0,
+[2026-12-06T11:48:09.782Z]                      "newMajor": 2026,
+[2026-12-06T11:48:09.782Z]                      "newMinor": 12,
+[2026-12-06T11:48:09.782Z]                      "newPatch": 4,
+[2026-12-06T11:48:09.782Z]                      "updateType": "minor",
+[2026-12-06T11:48:09.782Z]                      "isBreaking": false,
+[2026-12-06T11:48:09.782Z]                      "libYears": 0.1042107432775241,
+[2026-12-06T11:48:09.782Z]                      "branchName": "renovate/jdx-mise-2026.x"
+[2026-12-06T11:48:09.782Z]                    }
+[2026-12-06T11:48:09.782Z]                  ],
+[2026-12-06T11:48:09.782Z]                  "versioning": "semver-coerced",
+[2026-12-06T11:48:09.782Z]                  "warnings": [],
+[2026-12-06T11:48:09.782Z]                  "sourceUrl": "https://github.com/jdx/mise",
+[2026-12-06T11:48:09.782Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.782Z]                  "mostRecentTimestamp": "2026-12-06T11:05:15.000Z",
+[2026-12-06T11:48:09.782Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.782Z]                  "currentVersion": "v2026.10.23",
+[2026-12-06T11:48:09.782Z]                  "currentVersionTimestamp": "2026-10-29T10:12:05.000Z",
+[2026-12-06T11:48:09.782Z]                  "currentVersionAgeInDays": 38,
+[2026-12-06T11:48:09.782Z]                  "isSingleVersion": true,
+[2026-12-06T11:48:09.782Z]                  "fixedVersion": "2026.10.23"
+[2026-12-06T11:48:09.782Z]                }
+[2026-12-06T11:48:09.782Z]              ],
+[2026-12-06T11:48:09.782Z]              "packageFile": ".github/workflows/test.yaml"
+[2026-12-06T11:48:09.782Z]            }
+[2026-12-06T11:48:09.782Z]          ],
+[2026-12-06T11:48:09.782Z]          "mise": [
+[2026-12-06T11:48:09.782Z]            {
+[2026-12-06T11:48:09.782Z]              "deps": [
+[2026-12-06T11:48:09.782Z]                {
+[2026-12-06T11:48:09.783Z]                  "currentValue": "2.71.1",
+[2026-12-06T11:48:09.783Z]                  "datasource": "npm",
+[2026-12-06T11:48:09.783Z]                  "depName": "npm:@redocly/cli",
+[2026-12-06T11:48:09.783Z]                  "depType": "tools",
+[2026-12-06T11:48:09.783Z]                  "packageName": "@redocly/cli",
+[2026-12-06T11:48:09.783Z]                  "updates": [
+[2026-12-06T11:48:09.783Z]                    {
+[2026-12-06T11:48:09.783Z]                      "bucket": "non-major",
+[2026-12-06T11:48:09.783Z]                      "newVersion": "2.87.0",
+[2026-12-06T11:48:09.783Z]                      "newValue": "2.87.0",
+[2026-12-06T11:48:09.783Z]                      "hasAttestation": true,
+[2026-12-06T11:48:09.783Z]                      "downloadUrl": "https://registry.npmjs.org/@redocly/cli/-/cli-2.87.0.tgz",
+[2026-12-06T11:48:09.783Z]                      "newDigest": "sha512-A9JrwT846WC6ONTtkvxzxE1TXJjMqZQrDRcSTA9VOq9IZyt7oi/W5R+fgLc/aD7MdaQAe8V4s6ogBslAxtiSyQ==",
+[2026-12-06T11:48:09.783Z]                      "releaseTimestamp": "2026-12-02T15:58:54.673Z",
+[2026-12-06T11:48:09.783Z]                      "newVersionAgeInDays": 3,
+[2026-12-06T11:48:09.783Z]                      "newMajor": 2,
+[2026-12-06T11:48:09.783Z]                      "newMinor": 87,
+[2026-12-06T11:48:09.783Z]                      "newPatch": 0,
+[2026-12-06T11:48:09.783Z]                      "updateType": "minor",
+[2026-12-06T11:48:09.783Z]                      "isBreaking": false,
+[2026-12-06T11:48:09.783Z]                      "libYears": 0.1015282591007103,
+[2026-12-06T11:48:09.783Z]                      "branchName": "renovate/npm-redocly-cli-2.x"
+[2026-12-06T11:48:09.783Z]                    }
+[2026-12-06T11:48:09.783Z]                  ],
+[2026-12-06T11:48:09.783Z]                  "versioning": "npm",
+[2026-12-06T11:48:09.783Z]                  "warnings": [],
+[2026-12-06T11:48:09.783Z]                  "sourceUrl": "https://github.com/Redocly/redocly-cli",
+[2026-12-06T11:48:09.783Z]                  "registryUrl": "https://registry.npmjs.org",
+[2026-12-06T11:48:09.783Z]                  "currentVersion": "2.71.1",
+[2026-12-06T11:48:09.783Z]                  "currentVersionTimestamp": "2026-10-26T14:35:39.494Z",
+[2026-12-06T11:48:09.783Z]                  "currentVersionAgeInDays": 40,
+[2026-12-06T11:48:09.783Z]                  "isSingleVersion": true,
+[2026-12-06T11:48:09.783Z]                  "fixedVersion": "2.71.1"
+[2026-12-06T11:48:09.783Z]                },
+[2026-12-06T11:48:09.783Z]                {
+[2026-12-06T11:48:09.783Z]                  "currentValue": "0.9.0",
+[2026-12-06T11:48:09.783Z]                  "datasource": "pypi",
+[2026-12-06T11:48:09.783Z]                  "depName": "pipx:openapi-spec-validator",
+[2026-12-06T11:48:09.783Z]                  "depType": "tools",
+[2026-12-06T11:48:09.783Z]                  "packageName": "openapi-spec-validator",
+[2026-12-06T11:48:09.783Z]                  "updates": [],
+[2026-12-06T11:48:09.783Z]                  "versioning": "pep440",
+[2026-12-06T11:48:09.783Z]                  "warnings": [],
+[2026-12-06T11:48:09.783Z]                  "sourceUrl": "https://github.com/python-openapi/openapi-spec-validator",
+[2026-12-06T11:48:09.783Z]                  "registryUrl": "https://pypi.org/pypi",
+[2026-12-06T11:48:09.783Z]                  "mostRecentTimestamp": "2026-05-20T09:23:17.000Z",
+[2026-12-06T11:48:09.783Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.783Z]                  "currentVersion": "0.9.0",
+[2026-12-06T11:48:09.783Z]                  "currentVersionTimestamp": "2026-05-20T09:23:17.000Z",
+[2026-12-06T11:48:09.783Z]                  "currentVersionAgeInDays": 200,
+[2026-12-06T11:48:09.783Z]                  "fixedVersion": "0.9.0"
+[2026-12-06T11:48:09.783Z]                },
+[2026-12-06T11:48:09.783Z]                {
+[2026-12-06T11:48:09.783Z]                  "currentValue": "4.7.0",
+[2026-12-06T11:48:09.783Z]                  "datasource": "pypi",
+[2026-12-06T11:48:09.783Z]                  "depName": "pipx:pre-commit",
+[2026-12-06T11:48:09.783Z]                  "depType": "tools",
+[2026-12-06T11:48:09.783Z]                  "packageName": "pre-commit",
+[2026-12-06T11:48:09.783Z]                  "updates": [],
+[2026-12-06T11:48:09.783Z]                  "versioning": "pep440",
+[2026-12-06T11:48:09.783Z]                  "warnings": [],
+[2026-12-06T11:48:09.783Z]                  "sourceUrl": "https://github.com/pre-commit/pre-commit",
+[2026-12-06T11:48:09.783Z]                  "registryUrl": "https://pypi.org/pypi",
+[2026-12-06T11:48:09.783Z]                  "mostRecentTimestamp": "2026-10-12T20:45:38.000Z",
+[2026-12-06T11:48:09.783Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.783Z]                  "currentVersion": "4.7.0",
+[2026-12-06T11:48:09.783Z]                  "currentVersionTimestamp": "2026-10-12T20:45:38.000Z",
+[2026-12-06T11:48:09.783Z]                  "currentVersionAgeInDays": 54,
+[2026-12-06T11:48:09.783Z]                  "fixedVersion": "4.7.0"
+[2026-12-06T11:48:09.783Z]                },
+[2026-12-06T11:48:09.783Z]                {
+[2026-12-06T11:48:09.783Z]                  "currentValue": "4.1.3",
+[2026-12-06T11:48:09.783Z]                  "datasource": "pypi",
+[2026-12-06T11:48:09.783Z]                  "depName": "pipx:schemathesis",
+[2026-12-06T11:48:09.783Z]                  "depType": "tools",
+[2026-12-06T11:48:09.783Z]                  "packageName": "schemathesis",
+[2026-12-06T11:48:09.783Z]                  "updates": [
+[2026-12-06T11:48:09.783Z]                    {
+[2026-12-06T11:48:09.783Z]                      "bucket": "non-major",
+[2026-12-06T11:48:09.783Z]                      "newVersion": "4.35.0",
+[2026-12-06T11:48:09.783Z]                      "newValue": "4.35.0",
+[2026-12-06T11:48:09.783Z]                      "releaseTimestamp": "2026-12-04T11:28:53.000Z",
+[2026-12-06T11:48:09.783Z]                      "newVersionAgeInDays": 2,
+[2026-12-06T11:48:09.783Z]                      "newMajor": 4,
+[2026-12-06T11:48:09.783Z]                      "newMinor": 35,
+[2026-12-06T11:48:09.783Z]                      "newPatch": 0,
+[2026-12-06T11:48:09.783Z]                      "updateType": "minor",
+[2026-12-06T11:48:09.783Z]                      "isBreaking": false,
+[2026-12-06T11:48:09.783Z]                      "libYears": 1.2690532724505328,
+[2026-12-06T11:48:09.783Z]                      "branchName": "renovate/pipx-schemathesis-4.x"
+[2026-12-06T11:48:09.783Z]                    }
+[2026-12-06T11:48:09.783Z]                  ],
+[2026-12-06T11:48:09.783Z]                  "versioning": "pep440",
+[2026-12-06T11:48:09.783Z]                  "warnings": [],
+[2026-12-06T11:48:09.784Z]                  "sourceUrl": "https://github.com/schemathesis/schemathesis",
+[2026-12-06T11:48:09.784Z]                  "registryUrl": "https://pypi.org/pypi",
+[2026-12-06T11:48:09.784Z]                  "changelogUrl": "https://github.com/schemathesis/schemathesis/blob/master/CHANGELOG.md",
+[2026-12-06T11:48:09.784Z]                  "mostRecentTimestamp": "2026-12-04T11:28:53.000Z",
+[2026-12-06T11:48:09.784Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.784Z]                  "currentVersion": "4.1.3",
+[2026-12-06T11:48:09.784Z]                  "currentVersionTimestamp": "2025-08-28T06:34:29.000Z",
+[2026-12-06T11:48:09.784Z]                  "currentVersionAgeInDays": 465,
+[2026-12-06T11:48:09.784Z]                  "isSingleVersion": true,
+[2026-12-06T11:48:09.784Z]                  "fixedVersion": "4.1.3"
+[2026-12-06T11:48:09.784Z]                },
+[2026-12-06T11:48:09.784Z]                {
+[2026-12-06T11:48:09.784Z]                  "currentValue": "24.22.2",
+[2026-12-06T11:48:09.784Z]                  "datasource": "node-version",
+[2026-12-06T11:48:09.784Z]                  "depName": "node",
+[2026-12-06T11:48:09.784Z]                  "depType": "tools",
+[2026-12-06T11:48:09.784Z]                  "packageName": "node",
+[2026-12-06T11:48:09.784Z]                  "updates": [
+[2026-12-06T11:48:09.784Z]                    {
+[2026-12-06T11:48:09.784Z]                      "bucket": "non-major",
+[2026-12-06T11:48:09.784Z]                      "newVersion": "v24.23.0",
+[2026-12-06T11:48:09.784Z]                      "newValue": "24.23.0",
+[2026-12-06T11:48:09.784Z]                      "releaseTimestamp": "2026-11-30T00:00:00.000Z",
+[2026-12-06T11:48:09.784Z]                      "newVersionAgeInDays": 6,
+[2026-12-06T11:48:09.784Z]                      "newMajor": 24,
+[2026-12-06T11:48:09.784Z]                      "newMinor": 23,
+[2026-12-06T11:48:09.784Z]                      "newPatch": 0,
+[2026-12-06T11:48:09.784Z]                      "updateType": "minor",
+[2026-12-06T11:48:09.784Z]                      "isBreaking": false,
+[2026-12-06T11:48:09.784Z]                      "libYears": 0.09315068493150686,
+[2026-12-06T11:48:09.784Z]                      "branchName": "renovate/node-24.x"
+[2026-12-06T11:48:09.784Z]                    },
+[2026-12-06T11:48:09.784Z]                    {
+[2026-12-06T11:48:09.784Z]                      "bucket": "major",
+[2026-12-06T11:48:09.784Z]                      "newVersion": "v26.14.0",
+[2026-12-06T11:48:09.784Z]                      "newValue": "26.14.0",
+[2026-12-06T11:48:09.784Z]                      "releaseTimestamp": "2026-11-30T00:00:00.000Z",
+[2026-12-06T11:48:09.784Z]                      "newVersionAgeInDays": 6,
+[2026-12-06T11:48:09.784Z]                      "newMajor": 26,
+[2026-12-06T11:48:09.784Z]                      "newMinor": 14,
+[2026-12-06T11:48:09.784Z]                      "newPatch": 0,
+[2026-12-06T11:48:09.784Z]                      "updateType": "major",
+[2026-12-06T11:48:09.784Z]                      "isBreaking": true,
+[2026-12-06T11:48:09.784Z]                      "libYears": 0.09315068493150686,
+[2026-12-06T11:48:09.784Z]                      "branchName": "renovate/node-26.x"
+[2026-12-06T11:48:09.784Z]                    }
+[2026-12-06T11:48:09.784Z]                  ],
+[2026-12-06T11:48:09.784Z]                  "versioning": "node",
+[2026-12-06T11:48:09.784Z]                  "warnings": [],
+[2026-12-06T11:48:09.784Z]                  "sourceUrl": "https://github.com/nodejs/node",
+[2026-12-06T11:48:09.784Z]                  "registryUrl": "https://nodejs.org/dist",
+[2026-12-06T11:48:09.784Z]                  "homepage": "https://nodejs.org",
+[2026-12-06T11:48:09.784Z]                  "currentVersion": "v24.22.2",
+[2026-12-06T11:48:09.784Z]                  "currentVersionTimestamp": "2026-10-27T00:00:00.000Z",
+[2026-12-06T11:48:09.784Z]                  "currentVersionAgeInDays": 40,
+[2026-12-06T11:48:09.784Z]                  "isSingleVersion": true,
+[2026-12-06T11:48:09.784Z]                  "fixedVersion": "24.22.2"
+[2026-12-06T11:48:09.784Z]                },
+[2026-12-06T11:48:09.784Z]                {
+[2026-12-06T11:48:09.784Z]                  "currentValue": "1.18.4",
+[2026-12-06T11:48:09.784Z]                  "datasource": "github-releases",
+[2026-12-06T11:48:09.784Z]                  "depName": "pipx",
+[2026-12-06T11:48:09.784Z]                  "depType": "tools",
+[2026-12-06T11:48:09.784Z]                  "packageName": "pypa/pipx",
+[2026-12-06T11:48:09.784Z]                  "updates": [
+[2026-12-06T11:48:09.784Z]                    {
+[2026-12-06T11:48:09.784Z]                      "bucket": "non-major",
+[2026-12-06T11:48:09.784Z]                      "newVersion": "1.19.2",
+[2026-12-06T11:48:09.784Z]                      "newValue": "1.19.2",
+[2026-12-06T11:48:09.784Z]                      "releaseTimestamp": "2026-11-28T01:55:02.000Z",
+[2026-12-06T11:48:09.784Z]                      "newVersionAgeInDays": 8,
+[2026-12-06T11:48:09.784Z]                      "newMajor": 1,
+[2026-12-06T11:48:09.784Z]                      "newMinor": 19,
+[2026-12-06T11:48:09.784Z]                      "newPatch": 2,
+[2026-12-06T11:48:09.784Z]                      "updateType": "minor",
+[2026-12-06T11:48:09.784Z]                      "isBreaking": false,
+[2026-12-06T11:48:09.784Z]                      "libYears": 0.11178881278538813,
+[2026-12-06T11:48:09.784Z]                      "branchName": "renovate/pipx-1.x"
+[2026-12-06T11:48:09.784Z]                    }
+[2026-12-06T11:48:09.784Z]                  ],
+[2026-12-06T11:48:09.784Z]                  "versioning": "semver-coerced",
+[2026-12-06T11:48:09.784Z]                  "warnings": [],
+[2026-12-06T11:48:09.784Z]                  "sourceUrl": "https://github.com/pypa/pipx",
+[2026-12-06T11:48:09.784Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.784Z]                  "mostRecentTimestamp": "2026-11-28T01:55:02.000Z",
+[2026-12-06T11:48:09.784Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.784Z]                  "currentVersion": "1.18.4",
+[2026-12-06T11:48:09.784Z]                  "currentVersionTimestamp": "2026-10-18T06:38:50.000Z",
+[2026-12-06T11:48:09.784Z]                  "currentVersionAgeInDays": 49,
+[2026-12-06T11:48:09.784Z]                  "isSingleVersion": true,
+[2026-12-06T11:48:09.784Z]                  "fixedVersion": "1.18.4"
+[2026-12-06T11:48:09.784Z]                },
+[2026-12-06T11:48:09.784Z]                {
+[2026-12-06T11:48:09.785Z]                  "currentValue": "3.15.2",
+[2026-12-06T11:48:09.785Z]                  "datasource": "github-tags",
+[2026-12-06T11:48:09.785Z]                  "depName": "python",
+[2026-12-06T11:48:09.785Z]                  "depType": "tools",
+[2026-12-06T11:48:09.785Z]                  "extractVersion": "^v(?<version>\\S+)",
+[2026-12-06T11:48:09.785Z]                  "packageName": "python/cpython",
+[2026-12-06T11:48:09.785Z]                  "updates": [],
+[2026-12-06T11:48:09.785Z]                  "versioning": "semver-coerced",
+[2026-12-06T11:48:09.785Z]                  "warnings": [],
+[2026-12-06T11:48:09.785Z]                  "sourceUrl": "https://github.com/python/cpython",
+[2026-12-06T11:48:09.785Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.785Z]                  "mostRecentTimestamp": "2026-11-10T16:57:17.000Z",
+[2026-12-06T11:48:09.785Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.785Z]                  "currentVersion": "3.15.2",
+[2026-12-06T11:48:09.785Z]                  "currentVersionTimestamp": "2026-10-25T16:57:52.000Z",
+[2026-12-06T11:48:09.785Z]                  "currentVersionAgeInDays": 41,
+[2026-12-06T11:48:09.785Z]                  "fixedVersion": "3.15.2"
+[2026-12-06T11:48:09.785Z]                },
+[2026-12-06T11:48:09.785Z]                {
+[2026-12-06T11:48:09.785Z]                  "currentValue": "4.54.1",
+[2026-12-06T11:48:09.785Z]                  "datasource": "github-releases",
+[2026-12-06T11:48:09.785Z]                  "depName": "yq",
+[2026-12-06T11:48:09.785Z]                  "depType": "tools",
+[2026-12-06T11:48:09.785Z]                  "extractVersion": "^v(?<version>\\S+)",
+[2026-12-06T11:48:09.785Z]                  "packageName": "mikefarah/yq",
+[2026-12-06T11:48:09.785Z]                  "updates": [
+[2026-12-06T11:48:09.785Z]                    {
+[2026-12-06T11:48:09.785Z]                      "bucket": "non-major",
+[2026-12-06T11:48:09.785Z]                      "newVersion": "4.54.3",
+[2026-12-06T11:48:09.785Z]                      "newValue": "4.54.3",
+[2026-12-06T11:48:09.785Z]                      "releaseTimestamp": "2026-11-09T04:51:53.000Z",
+[2026-12-06T11:48:09.785Z]                      "newVersionAgeInDays": 27,
+[2026-12-06T11:48:09.785Z]                      "newMajor": 4,
+[2026-12-06T11:48:09.785Z]                      "newMinor": 54,
+[2026-12-06T11:48:09.785Z]                      "newPatch": 3,
+[2026-12-06T11:48:09.785Z]                      "updateType": "patch",
+[2026-12-06T11:48:09.785Z]                      "isBreaking": false,
+[2026-12-06T11:48:09.785Z]                      "libYears": 0.11238467148655505,
+[2026-12-06T11:48:09.785Z]                      "branchName": "renovate/yq-4.x"
+[2026-12-06T11:48:09.785Z]                    }
+[2026-12-06T11:48:09.785Z]                  ],
+[2026-12-06T11:48:09.785Z]                  "versioning": "semver-coerced",
+[2026-12-06T11:48:09.785Z]                  "warnings": [],
+[2026-12-06T11:48:09.785Z]                  "sourceUrl": "https://github.com/mikefarah/yq",
+[2026-12-06T11:48:09.785Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.785Z]                  "mostRecentTimestamp": "2026-11-09T04:51:53.000Z",
+[2026-12-06T11:48:09.785Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.785Z]                  "currentVersion": "4.54.1",
+[2026-12-06T11:48:09.785Z]                  "currentVersionTimestamp": "2026-09-29T04:22:30.000Z",
+[2026-12-06T11:48:09.785Z]                  "currentVersionAgeInDays": 68,
+[2026-12-06T11:48:09.785Z]                  "isSingleVersion": true,
+[2026-12-06T11:48:09.785Z]                  "fixedVersion": "4.54.1"
+[2026-12-06T11:48:09.785Z]                },
+[2026-12-06T11:48:09.785Z]                {
+[2026-12-06T11:48:09.785Z]                  "currentValue": "1.8.2",
+[2026-12-06T11:48:09.785Z]                  "datasource": "github-releases",
+[2026-12-06T11:48:09.785Z]                  "depName": "jq",
+[2026-12-06T11:48:09.785Z]                  "depType": "tools",
+[2026-12-06T11:48:09.785Z]                  "extractVersion": "^jq-(?<version>\\S+)",
+[2026-12-06T11:48:09.785Z]                  "packageName": "jqlang/jq",
+[2026-12-06T11:48:09.785Z]                  "updates": [],
+[2026-12-06T11:48:09.785Z]                  "versioning": "semver-coerced",
+[2026-12-06T11:48:09.785Z]                  "warnings": [],
+[2026-12-06T11:48:09.785Z]                  "sourceUrl": "https://github.com/jqlang/jq",
+[2026-12-06T11:48:09.785Z]                  "registryUrl": "https://github.com",
+[2026-12-06T11:48:09.785Z]                  "mostRecentTimestamp": "2026-06-20T14:11:27.000Z",
+[2026-12-06T11:48:09.785Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.785Z]                  "currentVersion": "1.8.2",
+[2026-12-06T11:48:09.785Z]                  "currentVersionTimestamp": "2026-06-20T14:11:27.000Z",
+[2026-12-06T11:48:09.785Z]                  "currentVersionAgeInDays": 168,
+[2026-12-06T11:48:09.785Z]                  "fixedVersion": "1.8.2"
+[2026-12-06T11:48:09.785Z]                },
+[2026-12-06T11:48:09.785Z]                {
+[2026-12-06T11:48:09.785Z]                  "currentValue": "1.0.1",
+[2026-12-06T11:48:09.785Z]                  "datasource": "pypi",
+[2026-12-06T11:48:09.785Z]                  "depName": "pipx:jinja2-cli",
+[2026-12-06T11:48:09.785Z]                  "depType": "tools",
+[2026-12-06T11:48:09.785Z]                  "packageName": "jinja2-cli",
+[2026-12-06T11:48:09.785Z]                  "updates": [],
+[2026-12-06T11:48:09.785Z]                  "versioning": "pep440",
+[2026-12-06T11:48:09.785Z]                  "warnings": [],
+[2026-12-06T11:48:09.785Z]                  "sourceUrl": "https://github.com/mattrobenolt/jinja2-cli",
+[2026-12-06T11:48:09.785Z]                  "registryUrl": "https://pypi.org/pypi",
+[2026-12-06T11:48:09.785Z]                  "mostRecentTimestamp": "2026-04-05T19:59:23.000Z",
+[2026-12-06T11:48:09.785Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.785Z]                  "currentVersion": "1.0.1",
+[2026-12-06T11:48:09.785Z]                  "currentVersionTimestamp": "2026-04-05T19:59:23.000Z",
+[2026-12-06T11:48:09.785Z]                  "currentVersionAgeInDays": 244,
+[2026-12-06T11:48:09.785Z]                  "fixedVersion": "1.0.1"
+[2026-12-06T11:48:09.785Z]                },
+[2026-12-06T11:48:09.785Z]                {
+[2026-12-06T11:48:09.785Z]                  "currentValue": "0.35.4",
+[2026-12-06T11:48:09.785Z]                  "datasource": "npm",
+[2026-12-06T11:48:09.785Z]                  "depName": "npm:@quobix/vacuum",
+[2026-12-06T11:48:09.785Z]                  "depType": "tools",
+[2026-12-06T11:48:09.785Z]                  "packageName": "@quobix/vacuum",
+[2026-12-06T11:48:09.785Z]                  "updates": [
+[2026-12-06T11:48:09.785Z]                    {
+[2026-12-06T11:48:09.785Z]                      "bucket": "non-major",
+[2026-12-06T11:48:09.785Z]                      "newVersion": "0.43.0",
+[2026-12-06T11:48:09.786Z]                      "newValue": "0.43.0",
+[2026-12-06T11:48:09.786Z]                      "hasAttestation": true,
+[2026-12-06T11:48:09.786Z]                      "downloadUrl": "https://registry.npmjs.org/@quobix/vacuum/-/vacuum-0.43.0.tgz",
+[2026-12-06T11:48:09.786Z]                      "newDigest": "sha512-h5FFpdRytlhiuNaBcXH9sskBy8J3mLCzOF0Ar6vxig+YwUpQGpbdyWUbBzY9EI+W2PnIN1WpdnOHeAY3gtDHTQ==",
+[2026-12-06T11:48:09.786Z]                      "releaseTimestamp": "2026-11-25T15:21:03.219Z",
+[2026-12-06T11:48:09.786Z]                      "newVersionAgeInDays": 10,
+[2026-12-06T11:48:09.786Z]                      "newMajor": 0,
+[2026-12-06T11:48:09.786Z]                      "newMinor": 43,
+[2026-12-06T11:48:09.786Z]                      "newPatch": 0,
+[2026-12-06T11:48:09.786Z]                      "updateType": "minor",
+[2026-12-06T11:48:09.786Z]                      "isBreaking": true,
+[2026-12-06T11:48:09.786Z]                      "libYears": 0.0849198765537798,
+[2026-12-06T11:48:09.786Z]                      "branchName": "renovate/npm-quobix-vacuum-0.x"
+[2026-12-06T11:48:09.786Z]                    }
+[2026-12-06T11:48:09.786Z]                  ],
+[2026-12-06T11:48:09.786Z]                  "versioning": "npm",
+[2026-12-06T11:48:09.786Z]                  "warnings": [],
+[2026-12-06T11:48:09.786Z]                  "sourceUrl": "https://github.com/daveshanley/vacuum",
+[2026-12-06T11:48:09.786Z]                  "registryUrl": "https://registry.npmjs.org",
+[2026-12-06T11:48:09.786Z]                  "homepage": "https://quobix.com/vacuum",
+[2026-12-06T11:48:09.786Z]                  "mostRecentTimestamp": "2026-11-25T15:21:03.219Z",
+[2026-12-06T11:48:09.786Z]                  "isAbandoned": false,
+[2026-12-06T11:48:09.786Z]                  "currentVersion": "0.35.4",
+[2026-12-06T11:48:09.786Z]                  "currentVersionTimestamp": "2026-10-25T15:27:09.992Z",
+[2026-12-06T11:48:09.786Z]                  "currentVersionAgeInDays": 41,
+[2026-12-06T11:48:09.786Z]                  "isSingleVersion": true,
+[2026-12-06T11:48:09.786Z]                  "fixedVersion": "0.35.4"
+[2026-12-06T11:48:09.786Z]                }
+[2026-12-06T11:48:09.786Z]              ],
+[2026-12-06T11:48:09.786Z]              "packageFile": "mise.toml",
+[2026-12-06T11:48:09.786Z]              "sharedConstraintsScope": {
+[2026-12-06T11:48:09.786Z]                "constraints": {
+[2026-12-06T11:48:09.786Z]                  "node": {"depName": "node", "value": "24.22.2"},
+[2026-12-06T11:48:09.786Z]                  "python": {"depName": "python", "value": "3.15.2"}
+[2026-12-06T11:48:09.786Z]                },
+[2026-12-06T11:48:09.786Z]                "directory": "",
+[2026-12-06T11:48:09.786Z]                "precedence": 7
+[2026-12-06T11:48:09.786Z]              }
+[2026-12-06T11:48:09.786Z]            }
+[2026-12-06T11:48:09.786Z]          ],
+[2026-12-06T11:48:09.786Z]          "renovate-config": [
+[2026-12-06T11:48:09.786Z]            {
+[2026-12-06T11:48:09.786Z]              "deps": [
+[2026-12-06T11:48:09.786Z]                {
+[2026-12-06T11:48:09.786Z]                  "depName": "idelsink/renovate-runner",
+[2026-12-06T11:48:09.786Z]                  "packageName": "idelsink/renovate-runner",
+[2026-12-06T11:48:09.786Z]                  "skipReason": "unspecified-version",
+[2026-12-06T11:48:09.786Z]                  "updates": []
+[2026-12-06T11:48:09.786Z]                }
+[2026-12-06T11:48:09.786Z]              ],
+[2026-12-06T11:48:09.786Z]              "packageFile": "renovate.json"
+[2026-12-06T11:48:09.786Z]            }
+[2026-12-06T11:48:09.786Z]          ]
+[2026-12-06T11:48:09.786Z]        }
+[2026-12-06T11:48:09.787Z] DEBUG: detectSemanticCommits() (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: semanticCommits: returning "enabled" from cache (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: processRepo() (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: Processing 9 branches: renovate/jdx-mise-2026.x, renovate/jdx-mise-action-5.x, renovate/node-24.x, renovate/node-26.x, renovate/npm-quobix-vacuum-0.x, renovate/npm-redocly-cli-2.x, renovate/pipx-1.x, renovate/pipx-schemathesis-4.x, renovate/yq-4.x (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: getBranchPr(renovate/yq-4.x) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: findPr(renovate/yq-4.x, undefined, open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: getBranchPr(renovate/jdx-mise-2026.x) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: findPr(renovate/jdx-mise-2026.x, undefined, open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: getBranchPr(renovate/npm-quobix-vacuum-0.x) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: findPr(renovate/npm-quobix-vacuum-0.x, undefined, open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: getBranchPr(renovate/npm-redocly-cli-2.x) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: findPr(renovate/npm-redocly-cli-2.x, undefined, open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: getBranchPr(renovate/pipx-1.x) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: findPr(renovate/pipx-1.x, undefined, open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: Found PR #35 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: getBranchPr(renovate/pipx-schemathesis-4.x) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: findPr(renovate/pipx-schemathesis-4.x, undefined, open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: Found PR #27 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: getBranchPr(renovate/jdx-mise-action-5.x) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: findPr(renovate/jdx-mise-action-5.x, undefined, open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: getBranchPr(renovate/node-24.x) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: findPr(renovate/node-24.x, undefined, open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: getBranchPr(renovate/node-26.x) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: findPr(renovate/node-26.x, undefined, open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: Found PR #38 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: 3 PRs are currently open (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: ConcurrentPRs count = 3 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: 0 PRs are currently open (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: VulnerabilityConcurrentPRs count = 0 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: 6 already existing branches found. (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: Branches count = 6 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: 0 already existing branches found. (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: VulnerabilityBranches count = 0 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: Calculating PRs created so far in this hour currentHourStart=2026-12-06T11:00:00.000Z (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: 0 PRs have been created so far in this hour. (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: HourlyPRs count = 0 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: Calculating commits so far in this hour currentHourStart=2026-12-06T11:00:00.000Z, for 9 branches (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: getAllBranchUpdateDates (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: syncGit(): Initializing git repository into /tmp/renovate/repos/github/idelsink/ikea-openapi (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:09.787Z] DEBUG: Performing blobless clone (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:10.842Z] DEBUG: git clone completed (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:10.842Z]        "durationMs": 1055
+[2026-12-06T11:48:10.867Z] DEBUG: latest repository commit (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:10.867Z]        "latestCommit": {
+[2026-12-06T11:48:10.867Z]          "hash": "2b5803210da191ae3b12bc8832f9ac78c23e7260",
+[2026-12-06T11:48:10.867Z]          "date": "2026-10-30T12:02:13+01:00",
+[2026-12-06T11:48:10.867Z]          "message": "chore(deps): update dependency npm:@redocly/cli to v2.71.1 (#6)",
+[2026-12-06T11:48:10.867Z]          "refs": "HEAD -> main, origin/main, origin/HEAD",
+[2026-12-06T11:48:10.867Z]          "body": "Co-authored-by: renovate-iws[bot] <260228940+renovate-iws[bot]@users.noreply.github.com>",
+[2026-12-06T11:48:10.867Z]          "author_name": "renovate-iws[bot]",
+[2026-12-06T11:48:10.867Z]          "author_email": "260228940+renovate-iws[bot]@users.noreply.github.com"
+[2026-12-06T11:48:10.867Z]        }
+[2026-12-06T11:48:10.878Z] DEBUG: Current branch SHA: 2b5803210da191ae3b12bc8832f9ac78c23e7260 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:10.890Z] DEBUG: 0 commits so far in this hour. (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:10.891Z] DEBUG: HourlyCommits count = 0 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:10.891Z] DEBUG: syncBranchState() (repository=idelsink/ikea-openapi, branch=renovate/yq-4.x)
+[2026-12-06T11:48:10.893Z] DEBUG: getBranchPr(renovate/yq-4.x) (repository=idelsink/ikea-openapi, branch=renovate/yq-4.x)
+[2026-12-06T11:48:10.893Z] DEBUG: findPr(renovate/yq-4.x, undefined, open) (repository=idelsink/ikea-openapi, branch=renovate/yq-4.x)
+[2026-12-06T11:48:10.893Z] DEBUG: branchExists=false (repository=idelsink/ikea-openapi, branch=renovate/yq-4.x)
+[2026-12-06T11:48:10.893Z] DEBUG: dependencyDashboardCheck=undefined (repository=idelsink/ikea-openapi, branch=renovate/yq-4.x)
+[2026-12-06T11:48:10.894Z] DEBUG: Check for closed PR because recreating closed PRs is disabled. (repository=idelsink/ikea-openapi, branch=renovate/yq-4.x)
+[2026-12-06T11:48:10.894Z] DEBUG: findPr(renovate/yq-4.x, chore(deps): update dependency yq to v4.54.3, !open) (repository=idelsink/ikea-openapi, branch=renovate/yq-4.x)
+[2026-12-06T11:48:10.894Z] DEBUG: prAlreadyExisted=false (repository=idelsink/ikea-openapi, branch=renovate/yq-4.x)
+[2026-12-06T11:48:10.894Z] DEBUG: Open PR Count: 3, Existing Branch Count: 6, Hourly PR Count: 0, Hourly Commit Count: 0 (repository=idelsink/ikea-openapi, branch=renovate/yq-4.x)
+[2026-12-06T11:48:10.895Z] DEBUG: prHourlyLimit of the upgrades present in this branch (repository=idelsink/ikea-openapi, branch=renovate/yq-4.x)
+[2026-12-06T11:48:10.895Z]        "limits": [{"depName": "yq", "prHourlyLimit": 2}]
+[2026-12-06T11:48:10.895Z] DEBUG: Calculated lowest prHourlyLimit among the upgrades present in this branch is 2. (repository=idelsink/ikea-openapi, branch=renovate/yq-4.x)
+[2026-12-06T11:48:10.895Z] DEBUG: branchConcurrentLimit of the upgrades present in this branch (repository=idelsink/ikea-openapi, branch=renovate/yq-4.x)
+[2026-12-06T11:48:10.895Z]        "limits": [{"depName": "yq", "branchConcurrentLimit": null}]
+[2026-12-06T11:48:10.895Z] DEBUG: Calculated lowest branchConcurrentLimit among the upgrades present in this branch is 5. (repository=idelsink/ikea-openapi, branch=renovate/yq-4.x)
+[2026-12-06T11:48:10.895Z] DEBUG: Branches limit reached (repository=idelsink/ikea-openapi, branch=renovate/yq-4.x)
+[2026-12-06T11:48:10.895Z]        "limitKey": "branchConcurrentLimit",
+[2026-12-06T11:48:10.895Z]        "currentCount": 6
+[2026-12-06T11:48:10.896Z] DEBUG: Reached branch limit - skipping branch creation (repository=idelsink/ikea-openapi, branch=renovate/yq-4.x)
+[2026-12-06T11:48:10.896Z] DEBUG: syncBranchState() (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.896Z] DEBUG: branch.isUpToDate(): needs recalculation (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.896Z] DEBUG: getBranchPr(renovate/jdx-mise-2026.x) (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.897Z] DEBUG: findPr(renovate/jdx-mise-2026.x, undefined, open) (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.897Z] DEBUG: branchExists=true (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.897Z] DEBUG: dependencyDashboardCheck=undefined (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.897Z] DEBUG: Check for closed PR because recreating closed PRs is disabled. (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.897Z] DEBUG: findPr(renovate/jdx-mise-2026.x, chore(deps): update dependency jdx/mise to v2026.12.4, !open) (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.898Z] DEBUG: prAlreadyExisted=false (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.898Z] DEBUG: Open PR Count: 3, Existing Branch Count: 6, Hourly PR Count: 0, Hourly Commit Count: 0 (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.898Z] DEBUG: commitHourlyLimit of the upgrades present in this branch (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.898Z]        "limits": [{"depName": "jdx/mise", "commitHourlyLimit": 0}]
+[2026-12-06T11:48:10.898Z] DEBUG: commitHourlyLimit of this branch is unlimited, because at least one of the upgrade has it's commitHourlyLimit set to "No limit" ie. 0 or null (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.898Z] DEBUG: Checking if PR has been edited (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.899Z] DEBUG: branch.isModified(): using cached result "false" (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.899Z] DEBUG: Checking schedule(schedule=before 6am on Monday, tz=null, now=2026-12-06T11:48:10.899Z) (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.900Z] DEBUG: Checking 1 schedule(s) (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.901Z] DEBUG: Checking schedule "before 6am on Monday" (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.901Z]        "parsedSchedule": {"schedules": [{"t_b": [21600], "d": [2]}], "exceptions": [], "error": -1}
+[2026-12-06T11:48:10.901Z] DEBUG: Package not scheduled (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.901Z] DEBUG: Skipping PR creation out of schedule (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-2026.x)
+[2026-12-06T11:48:10.902Z] DEBUG: syncBranchState() (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.902Z] DEBUG: branch.isUpToDate(): needs recalculation (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.902Z] DEBUG: getBranchPr(renovate/npm-quobix-vacuum-0.x) (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.902Z] DEBUG: findPr(renovate/npm-quobix-vacuum-0.x, undefined, open) (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.903Z] DEBUG: branchExists=true (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.903Z] DEBUG: dependencyDashboardCheck=undefined (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.903Z] DEBUG: Check for closed PR because recreating closed PRs is disabled. (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.903Z] DEBUG: findPr(renovate/npm-quobix-vacuum-0.x, chore(deps): update dependency npm:@quobix/vacuum to v0.43.0, !open) (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.904Z] DEBUG: prAlreadyExisted=false (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.904Z] DEBUG: Open PR Count: 3, Existing Branch Count: 6, Hourly PR Count: 0, Hourly Commit Count: 0 (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.904Z] DEBUG: commitHourlyLimit of the upgrades present in this branch (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.904Z]        "limits": [{"depName": "npm:@quobix/vacuum", "commitHourlyLimit": 0}]
+[2026-12-06T11:48:10.904Z] DEBUG: commitHourlyLimit of this branch is unlimited, because at least one of the upgrade has it's commitHourlyLimit set to "No limit" ie. 0 or null (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.904Z] DEBUG: Checking if PR has been edited (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.904Z] DEBUG: branch.isModified(): using cached result "false" (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.904Z] DEBUG: Checking schedule(schedule=before 6am on Monday, tz=null, now=2026-12-06T11:48:10.904Z) (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.904Z] DEBUG: Checking 1 schedule(s) (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.905Z] DEBUG: Checking schedule "before 6am on Monday" (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.905Z]        "parsedSchedule": {"schedules": [{"t_b": [21600], "d": [2]}], "exceptions": [], "error": -1}
+[2026-12-06T11:48:10.905Z] DEBUG: Package not scheduled (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.905Z] DEBUG: Skipping PR creation out of schedule (repository=idelsink/ikea-openapi, branch=renovate/npm-quobix-vacuum-0.x)
+[2026-12-06T11:48:10.905Z] DEBUG: syncBranchState() (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.906Z] DEBUG: branch.isUpToDate(): needs recalculation (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.906Z] DEBUG: getBranchPr(renovate/npm-redocly-cli-2.x) (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.906Z] DEBUG: findPr(renovate/npm-redocly-cli-2.x, undefined, open) (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.906Z] DEBUG: branchExists=true (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.906Z] DEBUG: dependencyDashboardCheck=undefined (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.906Z] DEBUG: Check for closed PR because recreating closed PRs is disabled. (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.906Z] DEBUG: findPr(renovate/npm-redocly-cli-2.x, chore(deps): update dependency npm:@redocly/cli to v2.87.0, !open) (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.907Z] DEBUG: prAlreadyExisted=false (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.907Z] DEBUG: Open PR Count: 3, Existing Branch Count: 6, Hourly PR Count: 0, Hourly Commit Count: 0 (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.907Z] DEBUG: commitHourlyLimit of the upgrades present in this branch (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.907Z]        "limits": [{"depName": "npm:@redocly/cli", "commitHourlyLimit": 0}]
+[2026-12-06T11:48:10.907Z] DEBUG: commitHourlyLimit of this branch is unlimited, because at least one of the upgrade has it's commitHourlyLimit set to "No limit" ie. 0 or null (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.907Z] DEBUG: Checking if PR has been edited (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.908Z] DEBUG: branch.isModified(): using cached result "false" (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.908Z] DEBUG: Checking schedule(schedule=before 6am on Monday, tz=null, now=2026-12-06T11:48:10.907Z) (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.908Z] DEBUG: Checking 1 schedule(s) (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.909Z] DEBUG: Checking schedule "before 6am on Monday" (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.909Z]        "parsedSchedule": {"schedules": [{"t_b": [21600], "d": [2]}], "exceptions": [], "error": -1}
+[2026-12-06T11:48:10.909Z] DEBUG: Package not scheduled (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.909Z] DEBUG: Skipping PR creation out of schedule (repository=idelsink/ikea-openapi, branch=renovate/npm-redocly-cli-2.x)
+[2026-12-06T11:48:10.909Z] DEBUG: syncBranchState() (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.909Z] DEBUG: branch.isUpToDate(): using cached result "true" (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.909Z] DEBUG: getBranchPr(renovate/pipx-1.x) (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.910Z] DEBUG: findPr(renovate/pipx-1.x, undefined, open) (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.910Z] DEBUG: Found PR #35 (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.910Z] DEBUG: branchExists=true (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.910Z] DEBUG: dependencyDashboardCheck=undefined (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.911Z] DEBUG: PR rebase requested=false (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.911Z] DEBUG: Open PR Count: 3, Existing Branch Count: 6, Hourly PR Count: 0, Hourly Commit Count: 0 (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.911Z] DEBUG: commitHourlyLimit of the upgrades present in this branch (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.911Z]        "limits": [{"depName": "pipx", "commitHourlyLimit": 0}]
+[2026-12-06T11:48:10.911Z] DEBUG: commitHourlyLimit of this branch is unlimited, because at least one of the upgrade has it's commitHourlyLimit set to "No limit" ie. 0 or null (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.911Z] DEBUG: Checking if PR has been edited (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.911Z] DEBUG: branch.isModified(): using cached result "false" (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.911Z] DEBUG: Found existing branch PR #35 (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.912Z] DEBUG: Checking schedule(schedule=before 6am on Monday, tz=null, now=2026-12-06T11:48:10.911Z) (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.912Z] DEBUG: Checking 1 schedule(s) (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.912Z] DEBUG: Checking schedule "before 6am on Monday" (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.912Z]        "parsedSchedule": {"schedules": [{"t_b": [21600], "d": [2]}], "exceptions": [], "error": -1}
+[2026-12-06T11:48:10.913Z] DEBUG: Package not scheduled (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:10.913Z] DEBUG: Branch + PR exists but is not scheduled -- will update if necessary (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.141Z] DEBUG: http cache: saving https://api.github.com/repos/idelsink/ikea-openapi/rules/branches/main (etag="16f7c699aeec1399377cce3803a63c4d17415c5ce08bc89498b0d260dea67e30", lastModified=undefined) (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.331Z] DEBUG: GET https://api.github.com/repos/idelsink/ikea-openapi/branches/main/protection = (code=ERR_NON_2XX_3XX_RESPONSE, statusCode=403 retryCount=0, duration=186) (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.332Z] DEBUG: GitHub failure: Resource not accessible by integration (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.332Z]        "err": {
+[2026-12-06T11:48:11.332Z]          "name": "HTTPError",
+[2026-12-06T11:48:11.332Z]          "code": "ERR_NON_2XX_3XX_RESPONSE",
+[2026-12-06T11:48:11.332Z]          "timings": {
+[2026-12-06T11:48:11.332Z]            "start": 1796557691142,
+[2026-12-06T11:48:11.332Z]            "socket": 1796557691142,
+[2026-12-06T11:48:11.332Z]            "lookup": 1796557691142,
+[2026-12-06T11:48:11.332Z]            "connect": 1796557691142,
+[2026-12-06T11:48:11.332Z]            "secureConnect": 1796557691142,
+[2026-12-06T11:48:11.332Z]            "upload": 1796557691142,
+[2026-12-06T11:48:11.332Z]            "response": 1796557691327,
+[2026-12-06T11:48:11.332Z]            "end": 1796557691328,
+[2026-12-06T11:48:11.332Z]            "phases": {
+[2026-12-06T11:48:11.332Z]              "wait": 0,
+[2026-12-06T11:48:11.332Z]              "dns": 12,
+[2026-12-06T11:48:11.332Z]              "tcp": 77,
+[2026-12-06T11:48:11.332Z]              "tls": 60,
+[2026-12-06T11:48:11.332Z]              "request": 0,
+[2026-12-06T11:48:11.332Z]              "firstByte": 185,
+[2026-12-06T11:48:11.332Z]              "download": 1,
+[2026-12-06T11:48:11.332Z]              "total": 186
+[2026-12-06T11:48:11.332Z]            }
+[2026-12-06T11:48:11.332Z]          },
+[2026-12-06T11:48:11.332Z]          "options": {
+[2026-12-06T11:48:11.332Z]            "headers": {
+[2026-12-06T11:48:11.332Z]              "user-agent": "Renovate/45.15.3 (https://github.com/renovatebot/renovate)",
+[2026-12-06T11:48:11.332Z]              "accept": "application/json, application/vnd.github.v3+json",
+[2026-12-06T11:48:11.332Z]              "authorization": "***********",
+[2026-12-06T11:48:11.332Z]              "accept-encoding": "gzip, deflate, br, zstd"
+[2026-12-06T11:48:11.332Z]            },
+[2026-12-06T11:48:11.332Z]            "url": "https://api.github.com/repos/idelsink/ikea-openapi/branches/main/protection",
+[2026-12-06T11:48:11.333Z]            "hostType": "github",
+[2026-12-06T11:48:11.333Z]            "username": "",
+[2026-12-06T11:48:11.333Z]            "password": "",
+[2026-12-06T11:48:11.333Z]            "method": "GET",
+[2026-12-06T11:48:11.333Z]            "http2": false
+[2026-12-06T11:48:11.333Z]          },
+[2026-12-06T11:48:11.333Z]          "message": "Request failed with status code 403 (Forbidden): GET https://api.github.com/repos/idelsink/ikea-openapi/branches/main/protection",
+[2026-12-06T11:48:11.333Z]          "response": {
+[2026-12-06T11:48:11.333Z]            "statusCode": 403,
+[2026-12-06T11:48:11.333Z]            "statusMessage": "Forbidden",
+[2026-12-06T11:48:11.333Z]            "body": {
+[2026-12-06T11:48:11.333Z]              "message": "Resource not accessible by integration",
+[2026-12-06T11:48:11.333Z]              "documentation_url": "https://docs.github.com/rest/branches/branch-protection#get-branch-protection",
+[2026-12-06T11:48:11.333Z]              "status": "403"
+[2026-12-06T11:48:11.333Z]            },
+[2026-12-06T11:48:11.333Z]            "headers": {
+[2026-12-06T11:48:11.333Z]              "date": "Sun, 06 Dec 2026 11:48:11 GMT",
+[2026-12-06T11:48:11.333Z]              "content-type": "application/json; charset=utf-8",
+[2026-12-06T11:48:11.333Z]              "x-github-media-type": "github.v3",
+[2026-12-06T11:48:11.333Z]              "x-accepted-github-permissions": "administration=read",
+[2026-12-06T11:48:11.333Z]              "x-github-api-version-selected": "2022-11-28",
+[2026-12-06T11:48:11.333Z]              "access-control-expose-headers": "ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning",
+[2026-12-06T11:48:11.333Z]              "access-control-allow-origin": "*",
+[2026-12-06T11:48:11.333Z]              "strict-transport-security": "max-age=31536000; includeSubdomains; preload",
+[2026-12-06T11:48:11.333Z]              "x-frame-options": "deny",
+[2026-12-06T11:48:11.333Z]              "x-content-type-options": "nosniff",
+[2026-12-06T11:48:11.333Z]              "x-xss-protection": "0",
+[2026-12-06T11:48:11.333Z]              "referrer-policy": "origin-when-cross-origin, strict-origin-when-cross-origin",
+[2026-12-06T11:48:11.333Z]              "content-security-policy": "default-src 'none'",
+[2026-12-06T11:48:11.333Z]              "vary": "Accept-Encoding, Accept, X-Requested-With",
+[2026-12-06T11:48:11.333Z]              "transfer-encoding": "chunked",
+[2026-12-06T11:48:11.333Z]              "server": "github.com",
+[2026-12-06T11:48:11.333Z]              "x-ratelimit-limit": "7050",
+[2026-12-06T11:48:11.333Z]              "x-ratelimit-remaining": "6533",
+[2026-12-06T11:48:11.333Z]              "x-ratelimit-reset": "1796559371",
+[2026-12-06T11:48:11.333Z]              "x-ratelimit-used": "517",
+[2026-12-06T11:48:11.333Z]              "x-ratelimit-resource": "core",
+[2026-12-06T11:48:11.333Z]              "x-github-request-id": "6828:27A061:7CA82:160CBA:6B154B7B",
+[2026-12-06T11:48:11.333Z]              "x-github-edge-region": "iad"
+[2026-12-06T11:48:11.333Z]            },
+[2026-12-06T11:48:11.333Z]            "httpVersion": "1.1",
+[2026-12-06T11:48:11.333Z]            "retryCount": 0
+[2026-12-06T11:48:11.333Z]          }
+[2026-12-06T11:48:11.333Z]        }
+[2026-12-06T11:48:11.333Z]        HTTPError: Request failed with status code 403 (Forbidden): GET https://**redacted**@16.2.0/node_modules/got/dist/source/as-promise/index.js:143:46
+[2026-12-06T11:48:11.333Z]            at Request.<anonymous> (file:///usr/local/renovate/node_modules/.pnpm/got@16.2.0/node_modules/got/dist/source/as-promise/index.js:147:19)
+[2026-12-06T11:48:11.333Z]            at Request.wrapper (node:events:639:12)
+[2026-12-06T11:48:11.333Z]            at Request.emit (node:events:514:20)
+[2026-12-06T11:48:11.333Z]            at Request.emit (node:domain:473:12)
+[2026-12-06T11:48:11.333Z]            at Request._onResponseBase (file:///usr/local/renovate/node_modules/.pnpm/got@16.2.0/node_modules/got/dist/source/core/index.js:1272:22)
+[2026-12-06T11:48:11.333Z]            at processTicksAndRejections (node:internal/process/task_queues:104:5)
+[2026-12-06T11:48:11.333Z]            at Request._onResponse (file:///usr/local/renovate/node_modules/.pnpm/got@16.2.0/node_modules/got/dist/source/core/index.js:1348:13)
+[2026-12-06T11:48:11.333Z] DEBUG: Branch protection: Do not have permissions to detect branch-protection for main (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.333Z] DEBUG: Converting rebaseWhen=auto to rebaseWhen=conflicted because no rule for behind-base-branch applies (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.333Z] DEBUG: Branch already exists (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.333Z] DEBUG: Skipping behind base branch check due to rebaseWhen=conflicted (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.333Z] DEBUG: isBranchConflicted(main, renovate/pipx-1.x) (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.333Z] DEBUG: branch.isConflicted(): using cached result "false" (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.334Z] DEBUG: Branch does not need rebasing (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.334Z] DEBUG: Using reuseExistingBranch: true (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.334Z] DEBUG: Checking if we can automerge branch (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.335Z] DEBUG: mergeStatus=no automerge (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.335Z] DEBUG: Ensuring PR (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.335Z] DEBUG: There are 0 errors and 0 warnings (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.335Z] DEBUG: getBranchPr(renovate/pipx-1.x) (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.335Z] DEBUG: findPr(renovate/pipx-1.x, undefined, open) (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.336Z] DEBUG: Found PR #35 (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.336Z] DEBUG: Found existing PR (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.336Z] DEBUG: PR fingerprints mismatch, processing PR (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:11.337Z] DEBUG: Fetching changelog: https://github.com/pypa/pipx (1.18.4 -> 1.19.2) (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:12.504Z] DEBUG: http cache: saving https://api.github.com/repos/pypa/pipx (etag=W/"89d9a01724c7c02d4617fdfa01eaa13c98a552b83dfd915202a16cf9fea3cfe1", lastModified=Sun, 06 Dec 2026 10:27:11 GMT) (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:12.746Z] DEBUG: http cache: saving https://api.github.com/repos/pypa/pipx/git/trees/main (etag=W/"ff5990de60842a986f676d50ae108a4d12da7d7d0dd8683c5ebdbe85b508daf4", lastModified=Sun, 06 Dec 2026 10:27:11 GMT) (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:12.920Z] DEBUG: Already fetched enough changelogs to hit the platform PR body limit, skipping version 1.18.8 and below (repository=pypa/pipx, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:12.920Z]        "project": {
+[2026-12-06T11:48:12.920Z]          "apiBaseUrl": "https://api.github.com/",
+[2026-12-06T11:48:12.920Z]          "baseUrl": "https://github.com/",
+[2026-12-06T11:48:12.920Z]          "type": "github",
+[2026-12-06T11:48:12.920Z]          "repository": "pypa/pipx",
+[2026-12-06T11:48:12.920Z]          "sourceUrl": "https://github.com/pypa/pipx",
+[2026-12-06T11:48:12.920Z]          "packageName": "pypa/pipx",
+[2026-12-06T11:48:12.920Z]          "depName": "pipx"
+[2026-12-06T11:48:12.920Z]        },
+[2026-12-06T11:48:12.920Z]        "skippingVersionFrom": "1.18.8",
+[2026-12-06T11:48:12.920Z]        "maxBodyLength": 50000
+[2026-12-06T11:48:13.235Z] DEBUG: Truncated PR body sections due to platform limitation of 50000 characters (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:13.304Z] DEBUG: Processing existing PR (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:13.306Z] DEBUG: setPrCache() (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:13.306Z] DEBUG: Pull Request #35 does not need updating (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:13.307Z] DEBUG: PR is not configured for automerge (repository=idelsink/ikea-openapi, branch=renovate/pipx-1.x)
+[2026-12-06T11:48:13.307Z] DEBUG: syncBranchState() (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.307Z] DEBUG: branch.isUpToDate(): using cached result "true" (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.307Z] DEBUG: getBranchPr(renovate/pipx-schemathesis-4.x) (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.307Z] DEBUG: findPr(renovate/pipx-schemathesis-4.x, undefined, open) (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.308Z] DEBUG: Found PR #27 (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.308Z] DEBUG: branchExists=true (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.308Z] DEBUG: dependencyDashboardCheck=undefined (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.308Z] DEBUG: PR rebase requested=false (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.308Z] DEBUG: Open PR Count: 3, Existing Branch Count: 6, Hourly PR Count: 0, Hourly Commit Count: 0 (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.308Z] DEBUG: commitHourlyLimit of the upgrades present in this branch (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.308Z]        "limits": [{"depName": "pipx:schemathesis", "commitHourlyLimit": 0}]
+[2026-12-06T11:48:13.308Z] DEBUG: commitHourlyLimit of this branch is unlimited, because at least one of the upgrade has it's commitHourlyLimit set to "No limit" ie. 0 or null (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.309Z] DEBUG: Checking if PR has been edited (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.309Z] DEBUG: branch.isModified(): using cached result "false" (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.309Z] DEBUG: Found existing branch PR #27 (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.309Z] DEBUG: Checking schedule(schedule=before 6am on Monday, tz=null, now=2026-12-06T11:48:13.309Z) (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.310Z] DEBUG: Checking 1 schedule(s) (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.310Z] DEBUG: Checking schedule "before 6am on Monday" (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.310Z]        "parsedSchedule": {"schedules": [{"t_b": [21600], "d": [2]}], "exceptions": [], "error": -1}
+[2026-12-06T11:48:13.310Z] DEBUG: Package not scheduled (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.311Z] DEBUG: Branch + PR exists but is not scheduled -- will update if necessary (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.311Z] DEBUG: Converting rebaseWhen=auto to rebaseWhen=conflicted because no rule for behind-base-branch applies (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.311Z] DEBUG: Branch already exists (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.312Z] DEBUG: Skipping behind base branch check due to rebaseWhen=conflicted (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.312Z] DEBUG: isBranchConflicted(main, renovate/pipx-schemathesis-4.x) (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.312Z] DEBUG: branch.isConflicted(): using cached result "false" (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.312Z] DEBUG: Branch does not need rebasing (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.312Z] DEBUG: Using reuseExistingBranch: true (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.312Z] DEBUG: Checking if we can automerge branch (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.312Z] DEBUG: mergeStatus=no automerge (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.312Z] DEBUG: Ensuring PR (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.312Z] DEBUG: There are 0 errors and 0 warnings (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.312Z] DEBUG: getBranchPr(renovate/pipx-schemathesis-4.x) (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.312Z] DEBUG: findPr(renovate/pipx-schemathesis-4.x, undefined, open) (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.312Z] DEBUG: Found PR #27 (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.312Z] DEBUG: Found existing PR (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.312Z] DEBUG: PR fingerprints mismatch, processing PR (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:13.313Z] DEBUG: Fetching changelog: https://github.com/schemathesis/schemathesis (4.1.3 -> 4.35.0) (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:21.258Z] DEBUG: http cache: saving https://api.github.com/repos/schemathesis/schemathesis (etag=W/"979f84b14b314a919098969dc87cb21aeaec93cf44727957e5fa03953f423237", lastModified=Sun, 06 Dec 2026 10:02:49 GMT) (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:21.513Z] DEBUG: http cache: saving https://api.github.com/repos/schemathesis/schemathesis/git/trees/master (etag=W/"858eef0cb1a691a94284470a068b92e95945544fe85e2b1b4ff0f99fc2838ec6", lastModified=Sun, 06 Dec 2026 10:02:49 GMT) (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:21.513Z] DEBUG: Multiple candidates for changelog file, using CHANGELOG.md (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:21.799Z] DEBUG: http cache: saving https://api.github.com/repos/schemathesis/schemathesis/git/blobs/c4d386f9465d30ccb4ed6b38381dc388027232ee (etag=W/"59be78a5284c4319614660543d66e50e5c12f8a557b8d60399c4c6df3d88a320", lastModified=undefined) (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:22.728Z] DEBUG: Already fetched enough changelogs to hit the platform PR body limit, skipping version 4.32.0 and below (repository=schemathesis/schemathesis, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:22.728Z]        "project": {
+[2026-12-06T11:48:22.728Z]          "apiBaseUrl": "https://api.github.com/",
+[2026-12-06T11:48:22.728Z]          "baseUrl": "https://github.com/",
+[2026-12-06T11:48:22.728Z]          "type": "github",
+[2026-12-06T11:48:22.728Z]          "repository": "schemathesis/schemathesis",
+[2026-12-06T11:48:22.728Z]          "sourceUrl": "https://github.com/schemathesis/schemathesis",
+[2026-12-06T11:48:22.728Z]          "packageName": "schemathesis",
+[2026-12-06T11:48:22.728Z]          "depName": "pipx:schemathesis"
+[2026-12-06T11:48:22.728Z]        },
+[2026-12-06T11:48:22.728Z]        "skippingVersionFrom": "4.32.0",
+[2026-12-06T11:48:22.728Z]        "maxBodyLength": 50000
+[2026-12-06T11:48:23.447Z] DEBUG: Truncated PR body sections due to platform limitation of 50000 characters (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:23.604Z] DEBUG: Processing existing PR (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:23.623Z] DEBUG: setPrCache() (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:23.623Z] DEBUG: Pull Request #27 does not need updating (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:23.623Z] DEBUG: PR is not configured for automerge (repository=idelsink/ikea-openapi, branch=renovate/pipx-schemathesis-4.x)
+[2026-12-06T11:48:23.623Z] DEBUG: syncBranchState() (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-action-5.x)
+[2026-12-06T11:48:23.624Z] DEBUG: getBranchPr(renovate/jdx-mise-action-5.x) (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-action-5.x)
+[2026-12-06T11:48:23.624Z] DEBUG: findPr(renovate/jdx-mise-action-5.x, undefined, open) (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-action-5.x)
+[2026-12-06T11:48:23.624Z] DEBUG: branchExists=false (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-action-5.x)
+[2026-12-06T11:48:23.624Z] DEBUG: dependencyDashboardCheck=undefined (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-action-5.x)
+[2026-12-06T11:48:23.624Z] DEBUG: Check for closed PR because recreating closed PRs is disabled. (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-action-5.x)
+[2026-12-06T11:48:23.624Z] DEBUG: findPr(renovate/jdx-mise-action-5.x, chore(deps): update jdx/mise-action action to v5.5.0, !open) (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-action-5.x)
+[2026-12-06T11:48:23.624Z] DEBUG: prAlreadyExisted=false (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-action-5.x)
+[2026-12-06T11:48:23.625Z] DEBUG: Open PR Count: 3, Existing Branch Count: 6, Hourly PR Count: 0, Hourly Commit Count: 0 (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-action-5.x)
+[2026-12-06T11:48:23.625Z] DEBUG: prHourlyLimit of the upgrades present in this branch (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-action-5.x)
+[2026-12-06T11:48:23.625Z]        "limits": [{"depName": "jdx/mise-action", "prHourlyLimit": 2}]
+[2026-12-06T11:48:23.625Z] DEBUG: Calculated lowest prHourlyLimit among the upgrades present in this branch is 2. (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-action-5.x)
+[2026-12-06T11:48:23.625Z] DEBUG: branchConcurrentLimit of the upgrades present in this branch (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-action-5.x)
+[2026-12-06T11:48:23.625Z]        "limits": [{"depName": "jdx/mise-action", "branchConcurrentLimit": null}]
+[2026-12-06T11:48:23.625Z] DEBUG: Calculated lowest branchConcurrentLimit among the upgrades present in this branch is 5. (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-action-5.x)
+[2026-12-06T11:48:23.626Z] DEBUG: Branches limit reached (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-action-5.x)
+[2026-12-06T11:48:23.626Z]        "limitKey": "branchConcurrentLimit",
+[2026-12-06T11:48:23.626Z]        "currentCount": 6
+[2026-12-06T11:48:23.626Z] DEBUG: Reached branch limit - skipping branch creation (repository=idelsink/ikea-openapi, branch=renovate/jdx-mise-action-5.x)
+[2026-12-06T11:48:23.626Z] DEBUG: syncBranchState() (repository=idelsink/ikea-openapi, branch=renovate/node-24.x)
+[2026-12-06T11:48:23.626Z] DEBUG: getBranchPr(renovate/node-24.x) (repository=idelsink/ikea-openapi, branch=renovate/node-24.x)
+[2026-12-06T11:48:23.626Z] DEBUG: findPr(renovate/node-24.x, undefined, open) (repository=idelsink/ikea-openapi, branch=renovate/node-24.x)
+[2026-12-06T11:48:23.626Z] DEBUG: branchExists=false (repository=idelsink/ikea-openapi, branch=renovate/node-24.x)
+[2026-12-06T11:48:23.627Z] DEBUG: dependencyDashboardCheck=undefined (repository=idelsink/ikea-openapi, branch=renovate/node-24.x)
+[2026-12-06T11:48:23.627Z] DEBUG: Check for closed PR because recreating closed PRs is disabled. (repository=idelsink/ikea-openapi, branch=renovate/node-24.x)
+[2026-12-06T11:48:23.627Z] DEBUG: findPr(renovate/node-24.x, chore(deps): update node.js to v24.23.0, !open) (repository=idelsink/ikea-openapi, branch=renovate/node-24.x)
+[2026-12-06T11:48:23.627Z] DEBUG: prAlreadyExisted=false (repository=idelsink/ikea-openapi, branch=renovate/node-24.x)
+[2026-12-06T11:48:23.627Z] DEBUG: Open PR Count: 3, Existing Branch Count: 6, Hourly PR Count: 0, Hourly Commit Count: 0 (repository=idelsink/ikea-openapi, branch=renovate/node-24.x)
+[2026-12-06T11:48:23.627Z] DEBUG: prHourlyLimit of the upgrades present in this branch (repository=idelsink/ikea-openapi, branch=renovate/node-24.x)
+[2026-12-06T11:48:23.627Z]        "limits": [{"depName": "node", "prHourlyLimit": 2}]
+[2026-12-06T11:48:23.627Z] DEBUG: Calculated lowest prHourlyLimit among the upgrades present in this branch is 2. (repository=idelsink/ikea-openapi, branch=renovate/node-24.x)
+[2026-12-06T11:48:23.628Z] DEBUG: branchConcurrentLimit of the upgrades present in this branch (repository=idelsink/ikea-openapi, branch=renovate/node-24.x)
+[2026-12-06T11:48:23.628Z]        "limits": [{"depName": "node", "branchConcurrentLimit": null}]
+[2026-12-06T11:48:23.628Z] DEBUG: Calculated lowest branchConcurrentLimit among the upgrades present in this branch is 5. (repository=idelsink/ikea-openapi, branch=renovate/node-24.x)
+[2026-12-06T11:48:23.628Z] DEBUG: Branches limit reached (repository=idelsink/ikea-openapi, branch=renovate/node-24.x)
+[2026-12-06T11:48:23.628Z]        "limitKey": "branchConcurrentLimit",
+[2026-12-06T11:48:23.628Z]        "currentCount": 6
+[2026-12-06T11:48:23.628Z] DEBUG: Reached branch limit - skipping branch creation (repository=idelsink/ikea-openapi, branch=renovate/node-24.x)
+[2026-12-06T11:48:23.628Z] DEBUG: syncBranchState() (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.628Z] DEBUG: branch.isUpToDate(): using cached result "true" (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.629Z] DEBUG: getBranchPr(renovate/node-26.x) (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.629Z] DEBUG: findPr(renovate/node-26.x, undefined, open) (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.629Z] DEBUG: Found PR #38 (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.629Z] DEBUG: branchExists=true (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.629Z] DEBUG: dependencyDashboardCheck=undefined (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.629Z] DEBUG: PR rebase requested=false (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.629Z] DEBUG: Open PR Count: 3, Existing Branch Count: 6, Hourly PR Count: 0, Hourly Commit Count: 0 (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.630Z] DEBUG: commitHourlyLimit of the upgrades present in this branch (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.630Z]        "limits": [{"depName": "node", "commitHourlyLimit": 0}]
+[2026-12-06T11:48:23.630Z] DEBUG: commitHourlyLimit of this branch is unlimited, because at least one of the upgrade has it's commitHourlyLimit set to "No limit" ie. 0 or null (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.630Z] DEBUG: Checking if PR has been edited (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.630Z] DEBUG: branch.isModified(): using cached result "false" (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.630Z] DEBUG: Found existing branch PR #38 (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.630Z] DEBUG: Checking schedule(schedule=before 6am on Monday, tz=null, now=2026-12-06T11:48:23.630Z) (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.631Z] DEBUG: Checking 1 schedule(s) (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.631Z] DEBUG: Checking schedule "before 6am on Monday" (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.631Z]        "parsedSchedule": {"schedules": [{"t_b": [21600], "d": [2]}], "exceptions": [], "error": -1}
+[2026-12-06T11:48:23.631Z] DEBUG: Package not scheduled (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.631Z] DEBUG: Branch + PR exists but is not scheduled -- will update if necessary (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.632Z] DEBUG: Converting rebaseWhen=auto to rebaseWhen=conflicted because no rule for behind-base-branch applies (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.632Z] DEBUG: Branch already exists (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.632Z] DEBUG: Skipping behind base branch check due to rebaseWhen=conflicted (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.632Z] DEBUG: isBranchConflicted(main, renovate/node-26.x) (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.632Z] DEBUG: branch.isConflicted(): using cached result "false" (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.632Z] DEBUG: Branch does not need rebasing (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.633Z] DEBUG: Using reuseExistingBranch: true (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.633Z] DEBUG: Checking if we can automerge branch (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.633Z] DEBUG: mergeStatus=no automerge (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.633Z] DEBUG: Ensuring PR (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.633Z] DEBUG: There are 0 errors and 0 warnings (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.633Z] DEBUG: getBranchPr(renovate/node-26.x) (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.633Z] DEBUG: findPr(renovate/node-26.x, undefined, open) (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.634Z] DEBUG: Found PR #38 (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.634Z] DEBUG: Found existing PR (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.634Z] DEBUG: PR fingerprints mismatch, processing PR (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:23.634Z] DEBUG: Fetching changelog: https://github.com/nodejs/node (v24.22.2 -> v26.14.0) (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:34.302Z] DEBUG: http cache: saving https://api.github.com/repos/nodejs/node (etag=W/"a4cd12379176de373d731a3ee70ffa658794fe5d85d742c31e41c1d281914446", lastModified=Sun, 06 Dec 2026 09:48:58 GMT) (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:34.534Z] DEBUG: http cache: saving https://api.github.com/repos/nodejs/node/git/trees/main (etag=W/"5d60d9b29f5c7d7e4dfc3662468121120c4d0dd700c2f4a268f2642971758f5e", lastModified=Sun, 06 Dec 2026 09:48:58 GMT) (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:34.791Z] DEBUG: http cache: saving https://api.github.com/repos/nodejs/node/git/blobs/8d843d8c7906ee2e4ac12989e5500954a0a97f80 (etag=W/"534728abc40b1f67a7ae03fc7c615ef300287611a4771789d966f6d29a87ec17", lastModified=undefined) (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:35.033Z] DEBUG: Already fetched enough changelogs to hit the platform PR body limit, skipping version v26.14.0 and below (repository=nodejs/node, branch=renovate/node-26.x)
+[2026-12-06T11:48:35.033Z]        "project": {
+[2026-12-06T11:48:35.033Z]          "apiBaseUrl": "https://api.github.com/",
+[2026-12-06T11:48:35.033Z]          "baseUrl": "https://github.com/",
+[2026-12-06T11:48:35.033Z]          "type": "github",
+[2026-12-06T11:48:35.033Z]          "repository": "nodejs/node",
+[2026-12-06T11:48:35.033Z]          "sourceUrl": "https://github.com/nodejs/node",
+[2026-12-06T11:48:35.033Z]          "packageName": "node",
+[2026-12-06T11:48:35.033Z]          "depName": "node"
+[2026-12-06T11:48:35.033Z]        },
+[2026-12-06T11:48:35.033Z]        "skippingVersionFrom": "v26.14.0",
+[2026-12-06T11:48:35.033Z]        "maxBodyLength": 50000
+[2026-12-06T11:48:35.665Z] DEBUG: Truncated PR body sections due to platform limitation of 50000 characters (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:35.827Z] DEBUG: Processing existing PR (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:35.829Z] DEBUG: setPrCache() (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:35.829Z] DEBUG: Pull Request #38 does not need updating (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:35.830Z] DEBUG: PR is not configured for automerge (repository=idelsink/ikea-openapi, branch=renovate/node-26.x)
+[2026-12-06T11:48:35.830Z] DEBUG: getBranchPr(renovate/jdx-mise-2026.x) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.830Z] DEBUG: findPr(renovate/jdx-mise-2026.x, undefined, open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.831Z] DEBUG: getBranchUpdateDate(): using cached result "2026-10-29T22:00:24.000+00:00" (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.831Z] DEBUG: getBranchPr(renovate/npm-quobix-vacuum-0.x) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.831Z] DEBUG: findPr(renovate/npm-quobix-vacuum-0.x, undefined, open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.831Z] DEBUG: getBranchUpdateDate(): using cached result "2026-10-29T22:00:47.000+00:00" (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.832Z] DEBUG: getBranchPr(renovate/npm-redocly-cli-2.x) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.832Z] DEBUG: findPr(renovate/npm-redocly-cli-2.x, undefined, open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.833Z] DEBUG: getBranchUpdateDate(): using cached result "2026-10-29T22:01:25.000+00:00" (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.833Z] DEBUG: getBranchPr(renovate/pipx-1.x) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.833Z] DEBUG: findPr(renovate/pipx-1.x, undefined, open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.833Z] DEBUG: Found PR #35 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.833Z] DEBUG: getBranchUpdateDate(): using cached result "2026-11-28T11:40:20.000+00:00" (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.833Z] DEBUG: getBranchPr(renovate/pipx-schemathesis-4.x) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.833Z] DEBUG: findPr(renovate/pipx-schemathesis-4.x, undefined, open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.833Z] DEBUG: Found PR #27 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.833Z] DEBUG: getBranchUpdateDate(): using cached result "2026-12-05T11:52:51.000+00:00" (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.834Z] DEBUG: getBranchPr(renovate/node-26.x) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.834Z] DEBUG: findPr(renovate/node-26.x, undefined, open) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.834Z] DEBUG: Found PR #38 (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:35.834Z] DEBUG: getBranchUpdateDate(): using cached result "2026-12-01T20:56:46.000+00:00" (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:36.029Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/ikea-openapi/contents/renovate.json from 2026-12-06T11:48:02.084Z (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:36.030Z] DEBUG: Config does not need migration (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:36.030Z] DEBUG: ensureDependencyDashboard() (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:36.030Z] DEBUG: Ensuring Dependency Dashboard (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:36.031Z] DEBUG: Checking packageFiles for deprecated or replacement packages (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:36.359Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/ikea-openapi/issues/2 from 2026-12-06T11:48:03.401Z (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:36.359Z] DEBUG: Issues cache: Updating issue 2 in cache (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:36.642Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/ikea-openapi/issues/2 from 2026-12-06T11:48:36.358Z (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:36.642Z] DEBUG: Issues cache: Updating issue 2 in cache (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:36.653Z] DEBUG: ensureIssue(Dependency Dashboard) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:36.928Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/ikea-openapi/issues/2 from 2026-12-06T11:48:36.641Z (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:36.929Z] DEBUG: Issues cache: Updating issue 2 in cache (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:36.929Z] DEBUG: Patching issue (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.677Z] DEBUG: Issues cache: Updating issue 2 in cache (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.677Z] DEBUG: Issue updated (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.677Z] DEBUG: checkReconfigureBranch() (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.677Z] DEBUG: No reconfigure branch found (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.677Z]        "reconfigureBranch": "renovate/reconfigure"
+[2026-12-06T11:48:37.677Z] DEBUG: Removing any stale branches (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.678Z] DEBUG: config.repoIsOnboarded=true (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.678Z] DEBUG: Branch lists (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.678Z]        "branchList": [
+[2026-12-06T11:48:37.678Z]          "renovate/jdx-mise-2026.x",
+[2026-12-06T11:48:37.678Z]          "renovate/jdx-mise-action-5.x",
+[2026-12-06T11:48:37.678Z]          "renovate/node-24.x",
+[2026-12-06T11:48:37.678Z]          "renovate/node-26.x",
+[2026-12-06T11:48:37.678Z]          "renovate/npm-quobix-vacuum-0.x",
+[2026-12-06T11:48:37.678Z]          "renovate/npm-redocly-cli-2.x",
+[2026-12-06T11:48:37.678Z]          "renovate/pipx-1.x",
+[2026-12-06T11:48:37.678Z]          "renovate/pipx-schemathesis-4.x",
+[2026-12-06T11:48:37.678Z]          "renovate/yq-4.x"
+[2026-12-06T11:48:37.678Z]        ],
+[2026-12-06T11:48:37.678Z]        "renovateBranches": [
+[2026-12-06T11:48:37.678Z]          "renovate/jdx-mise-2026.x",
+[2026-12-06T11:48:37.678Z]          "renovate/node-26.x",
+[2026-12-06T11:48:37.678Z]          "renovate/npm-quobix-vacuum-0.x",
+[2026-12-06T11:48:37.678Z]          "renovate/npm-redocly-cli-2.x",
+[2026-12-06T11:48:37.678Z]          "renovate/pipx-1.x",
+[2026-12-06T11:48:37.678Z]          "renovate/pipx-schemathesis-4.x"
+[2026-12-06T11:48:37.678Z]        ]
+[2026-12-06T11:48:37.678Z] DEBUG: remainingBranches= (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.678Z] DEBUG: No branches to clean up (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.704Z] DEBUG: PackageFiles.clear() - Package files deleted (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.705Z] DEBUG: Repo is activated (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.711Z] DEBUG: Branch summary (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.711Z]        "cacheModified": true,
+[2026-12-06T11:48:37.711Z]        "baseBranches": [{"branchName": "main", "sha": "2b5803210da191ae3b12bc8832f9ac78c23e7260"}],
+[2026-12-06T11:48:37.711Z]        "branches": [
+[2026-12-06T11:48:37.711Z]          {
+[2026-12-06T11:48:37.711Z]            "automerge": false,
+[2026-12-06T11:48:37.711Z]            "baseBranch": "main",
+[2026-12-06T11:48:37.711Z]            "baseBranchSha": "2b5803210da191ae3b12bc8832f9ac78c23e7260",
+[2026-12-06T11:48:37.711Z]            "branchName": "renovate/jdx-mise-2026.x",
+[2026-12-06T11:48:37.711Z]            "branchSha": "37cb7f374c67508e341f923f17f6c2922cf5d561",
+[2026-12-06T11:48:37.711Z]            "isModified": false,
+[2026-12-06T11:48:37.711Z]            "isPristine": false
+[2026-12-06T11:48:37.711Z]          },
+[2026-12-06T11:48:37.711Z]          {
+[2026-12-06T11:48:37.711Z]            "automerge": false,
+[2026-12-06T11:48:37.711Z]            "baseBranch": "main",
+[2026-12-06T11:48:37.711Z]            "baseBranchSha": "2b5803210da191ae3b12bc8832f9ac78c23e7260",
+[2026-12-06T11:48:37.711Z]            "branchName": "renovate/npm-quobix-vacuum-0.x",
+[2026-12-06T11:48:37.711Z]            "branchSha": "fe99808f21eb9d21268f8764d167c94362c1ba75",
+[2026-12-06T11:48:37.711Z]            "isModified": false,
+[2026-12-06T11:48:37.711Z]            "isPristine": false
+[2026-12-06T11:48:37.711Z]          },
+[2026-12-06T11:48:37.711Z]          {
+[2026-12-06T11:48:37.711Z]            "automerge": false,
+[2026-12-06T11:48:37.711Z]            "baseBranch": "main",
+[2026-12-06T11:48:37.712Z]            "baseBranchSha": "2b5803210da191ae3b12bc8832f9ac78c23e7260",
+[2026-12-06T11:48:37.712Z]            "branchName": "renovate/npm-redocly-cli-2.x",
+[2026-12-06T11:48:37.712Z]            "branchSha": "a7ac45ee6782a681d9c339298c8237d271abef63",
+[2026-12-06T11:48:37.712Z]            "isModified": false,
+[2026-12-06T11:48:37.712Z]            "isPristine": false
+[2026-12-06T11:48:37.712Z]          },
+[2026-12-06T11:48:37.712Z]          {
+[2026-12-06T11:48:37.712Z]            "automerge": false,
+[2026-12-06T11:48:37.712Z]            "baseBranch": "main",
+[2026-12-06T11:48:37.712Z]            "baseBranchSha": "2b5803210da191ae3b12bc8832f9ac78c23e7260",
+[2026-12-06T11:48:37.712Z]            "branchName": "renovate/pipx-1.x",
+[2026-12-06T11:48:37.712Z]            "branchSha": "d205d43a106b18301d0e76441c40416d27daed08",
+[2026-12-06T11:48:37.712Z]            "isModified": false,
+[2026-12-06T11:48:37.712Z]            "isPristine": true
+[2026-12-06T11:48:37.712Z]          },
+[2026-12-06T11:48:37.712Z]          {
+[2026-12-06T11:48:37.712Z]            "automerge": false,
+[2026-12-06T11:48:37.712Z]            "baseBranch": "main",
+[2026-12-06T11:48:37.712Z]            "baseBranchSha": "2b5803210da191ae3b12bc8832f9ac78c23e7260",
+[2026-12-06T11:48:37.712Z]            "branchName": "renovate/pipx-schemathesis-4.x",
+[2026-12-06T11:48:37.712Z]            "branchSha": "7e56b8b4aee679af3c34b8095b2548cfd58a0447",
+[2026-12-06T11:48:37.712Z]            "isModified": false,
+[2026-12-06T11:48:37.712Z]            "isPristine": true
+[2026-12-06T11:48:37.712Z]          },
+[2026-12-06T11:48:37.712Z]          {
+[2026-12-06T11:48:37.712Z]            "automerge": false,
+[2026-12-06T11:48:37.712Z]            "baseBranch": "main",
+[2026-12-06T11:48:37.712Z]            "baseBranchSha": "2b5803210da191ae3b12bc8832f9ac78c23e7260",
+[2026-12-06T11:48:37.712Z]            "branchName": "renovate/node-26.x",
+[2026-12-06T11:48:37.712Z]            "branchSha": "554c6af421a1c6a73d0b35bf5e78fce45aa941dc",
+[2026-12-06T11:48:37.712Z]            "isModified": false,
+[2026-12-06T11:48:37.712Z]            "isPristine": true
+[2026-12-06T11:48:37.712Z]          }
+[2026-12-06T11:48:37.712Z]        ],
+[2026-12-06T11:48:37.712Z]        "defaultBranch": "main",
+[2026-12-06T11:48:37.712Z]        "inactiveBranches": ["renovate/yq-4.x", "renovate/jdx-mise-action-5.x", "renovate/node-24.x"]
+[2026-12-06T11:48:37.714Z] DEBUG: branches info extended (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.714Z]        "branchesInformation": [
+[2026-12-06T11:48:37.714Z]          {
+[2026-12-06T11:48:37.714Z]            "baseBranch": "main",
+[2026-12-06T11:48:37.714Z]            "branchName": "renovate/yq-4.x",
+[2026-12-06T11:48:37.714Z]            "prNo": null,
+[2026-12-06T11:48:37.714Z]            "prTitle": "chore(deps): update dependency yq to v4.54.3",
+[2026-12-06T11:48:37.714Z]            "result": "branch-limit-reached",
+[2026-12-06T11:48:37.714Z]            "upgrades": [
+[2026-12-06T11:48:37.714Z]              {
+[2026-12-06T11:48:37.714Z]                "datasource": "github-releases",
+[2026-12-06T11:48:37.714Z]                "depName": "yq",
+[2026-12-06T11:48:37.714Z]                "displayPending": "",
+[2026-12-06T11:48:37.714Z]                "fixedVersion": "4.54.1",
+[2026-12-06T11:48:37.714Z]                "currentVersion": "4.54.1",
+[2026-12-06T11:48:37.714Z]                "currentValue": "4.54.1",
+[2026-12-06T11:48:37.714Z]                "newValue": "4.54.3",
+[2026-12-06T11:48:37.714Z]                "newVersion": "4.54.3",
+[2026-12-06T11:48:37.714Z]                "packageFile": "mise.toml",
+[2026-12-06T11:48:37.714Z]                "updateType": "patch",
+[2026-12-06T11:48:37.714Z]                "packageName": "mikefarah/yq"
+[2026-12-06T11:48:37.715Z]              }
+[2026-12-06T11:48:37.715Z]            ]
+[2026-12-06T11:48:37.715Z]          },
+[2026-12-06T11:48:37.715Z]          {
+[2026-12-06T11:48:37.715Z]            "baseBranch": "main",
+[2026-12-06T11:48:37.715Z]            "branchName": "renovate/jdx-mise-2026.x",
+[2026-12-06T11:48:37.715Z]            "prNo": null,
+[2026-12-06T11:48:37.715Z]            "prTitle": "chore(deps): update dependency jdx/mise to v2026.12.4",
+[2026-12-06T11:48:37.715Z]            "result": "not-scheduled",
+[2026-12-06T11:48:37.715Z]            "upgrades": [
+[2026-12-06T11:48:37.715Z]              {
+[2026-12-06T11:48:37.715Z]                "datasource": "github-release-attachments",
+[2026-12-06T11:48:37.715Z]                "depName": "jdx/mise",
+[2026-12-06T11:48:37.715Z]                "displayPending": "",
+[2026-12-06T11:48:37.715Z]                "fixedVersion": "2026.10.23",
+[2026-12-06T11:48:37.715Z]                "currentVersion": "v2026.10.23",
+[2026-12-06T11:48:37.715Z]                "currentValue": "2026.10.23",
+[2026-12-06T11:48:37.715Z]                "newValue": "2026.12.4",
+[2026-12-06T11:48:37.715Z]                "newVersion": "v2026.12.4",
+[2026-12-06T11:48:37.715Z]                "packageFile": ".github/workflows/test.yaml",
+[2026-12-06T11:48:37.715Z]                "updateType": "minor",
+[2026-12-06T11:48:37.715Z]                "packageName": "jdx/mise"
+[2026-12-06T11:48:37.715Z]              },
+[2026-12-06T11:48:37.715Z]              {
+[2026-12-06T11:48:37.715Z]                "datasource": "github-release-attachments",
+[2026-12-06T11:48:37.715Z]                "depName": "jdx/mise",
+[2026-12-06T11:48:37.715Z]                "displayPending": "",
+[2026-12-06T11:48:37.715Z]                "fixedVersion": "2026.10.23",
+[2026-12-06T11:48:37.715Z]                "currentVersion": "v2026.10.23",
+[2026-12-06T11:48:37.715Z]                "currentValue": "2026.10.23",
+[2026-12-06T11:48:37.715Z]                "newValue": "2026.12.4",
+[2026-12-06T11:48:37.715Z]                "newVersion": "v2026.12.4",
+[2026-12-06T11:48:37.715Z]                "packageFile": ".github/workflows/scheduled-test.yaml",
+[2026-12-06T11:48:37.715Z]                "updateType": "minor",
+[2026-12-06T11:48:37.715Z]                "packageName": "jdx/mise"
+[2026-12-06T11:48:37.715Z]              },
+[2026-12-06T11:48:37.715Z]              {
+[2026-12-06T11:48:37.715Z]                "datasource": "github-release-attachments",
+[2026-12-06T11:48:37.715Z]                "depName": "jdx/mise",
+[2026-12-06T11:48:37.715Z]                "displayPending": "",
+[2026-12-06T11:48:37.715Z]                "fixedVersion": "2026.10.23",
+[2026-12-06T11:48:37.715Z]                "currentVersion": "v2026.10.23",
+[2026-12-06T11:48:37.715Z]                "currentValue": "2026.10.23",
+[2026-12-06T11:48:37.715Z]                "newValue": "2026.12.4",
+[2026-12-06T11:48:37.715Z]                "newVersion": "v2026.12.4",
+[2026-12-06T11:48:37.715Z]                "packageFile": ".github/workflows/deploy-pages.yaml",
+[2026-12-06T11:48:37.715Z]                "updateType": "minor",
+[2026-12-06T11:48:37.715Z]                "packageName": "jdx/mise"
+[2026-12-06T11:48:37.715Z]              }
+[2026-12-06T11:48:37.715Z]            ]
+[2026-12-06T11:48:37.715Z]          },
+[2026-12-06T11:48:37.715Z]          {
+[2026-12-06T11:48:37.715Z]            "baseBranch": "main",
+[2026-12-06T11:48:37.715Z]            "branchName": "renovate/npm-quobix-vacuum-0.x",
+[2026-12-06T11:48:37.715Z]            "prNo": null,
+[2026-12-06T11:48:37.715Z]            "prTitle": "chore(deps): update dependency npm:@quobix/vacuum to v0.43.0",
+[2026-12-06T11:48:37.715Z]            "result": "not-scheduled",
+[2026-12-06T11:48:37.715Z]            "upgrades": [
+[2026-12-06T11:48:37.715Z]              {
+[2026-12-06T11:48:37.715Z]                "datasource": "npm",
+[2026-12-06T11:48:37.715Z]                "depName": "npm:@quobix/vacuum",
+[2026-12-06T11:48:37.715Z]                "displayPending": "",
+[2026-12-06T11:48:37.715Z]                "fixedVersion": "0.35.4",
+[2026-12-06T11:48:37.715Z]                "currentVersion": "0.35.4",
+[2026-12-06T11:48:37.715Z]                "currentValue": "0.35.4",
+[2026-12-06T11:48:37.715Z]                "newValue": "0.43.0",
+[2026-12-06T11:48:37.715Z]                "newVersion": "0.43.0",
+[2026-12-06T11:48:37.715Z]                "newDigest": "sha512-h5FFpdRytlhiuNaBcXH9sskBy8J3mLCzOF0Ar6vxig+YwUpQGpbdyWUbBzY9EI+W2PnIN1WpdnOHeAY3gtDHTQ==",
+[2026-12-06T11:48:37.715Z]                "packageFile": "mise.toml",
+[2026-12-06T11:48:37.715Z]                "updateType": "minor",
+[2026-12-06T11:48:37.715Z]                "packageName": "@quobix/vacuum"
+[2026-12-06T11:48:37.715Z]              }
+[2026-12-06T11:48:37.715Z]            ]
+[2026-12-06T11:48:37.715Z]          },
+[2026-12-06T11:48:37.715Z]          {
+[2026-12-06T11:48:37.715Z]            "baseBranch": "main",
+[2026-12-06T11:48:37.715Z]            "branchName": "renovate/npm-redocly-cli-2.x",
+[2026-12-06T11:48:37.715Z]            "prNo": null,
+[2026-12-06T11:48:37.715Z]            "prTitle": "chore(deps): update dependency npm:@redocly/cli to v2.87.0",
+[2026-12-06T11:48:37.715Z]            "result": "not-scheduled",
+[2026-12-06T11:48:37.715Z]            "upgrades": [
+[2026-12-06T11:48:37.715Z]              {
+[2026-12-06T11:48:37.715Z]                "datasource": "npm",
+[2026-12-06T11:48:37.715Z]                "depName": "npm:@redocly/cli",
+[2026-12-06T11:48:37.715Z]                "displayPending": "",
+[2026-12-06T11:48:37.715Z]                "fixedVersion": "2.71.1",
+[2026-12-06T11:48:37.715Z]                "currentVersion": "2.71.1",
+[2026-12-06T11:48:37.715Z]                "currentValue": "2.71.1",
+[2026-12-06T11:48:37.715Z]                "newValue": "2.87.0",
+[2026-12-06T11:48:37.715Z]                "newVersion": "2.87.0",
+[2026-12-06T11:48:37.715Z]                "newDigest": "sha512-A9JrwT846WC6ONTtkvxzxE1TXJjMqZQrDRcSTA9VOq9IZyt7oi/W5R+fgLc/aD7MdaQAe8V4s6ogBslAxtiSyQ==",
+[2026-12-06T11:48:37.715Z]                "packageFile": "mise.toml",
+[2026-12-06T11:48:37.715Z]                "updateType": "minor",
+[2026-12-06T11:48:37.715Z]                "packageName": "@redocly/cli"
+[2026-12-06T11:48:37.715Z]              }
+[2026-12-06T11:48:37.715Z]            ]
+[2026-12-06T11:48:37.715Z]          },
+[2026-12-06T11:48:37.715Z]          {
+[2026-12-06T11:48:37.715Z]            "baseBranch": "main",
+[2026-12-06T11:48:37.715Z]            "branchName": "renovate/pipx-1.x",
+[2026-12-06T11:48:37.715Z]            "prNo": 35,
+[2026-12-06T11:48:37.715Z]            "prTitle": "chore(deps): update dependency pipx to v1.19.2",
+[2026-12-06T11:48:37.715Z]            "result": "done",
+[2026-12-06T11:48:37.715Z]            "upgrades": [
+[2026-12-06T11:48:37.715Z]              {
+[2026-12-06T11:48:37.715Z]                "datasource": "github-releases",
+[2026-12-06T11:48:37.715Z]                "depName": "pipx",
+[2026-12-06T11:48:37.715Z]                "displayPending": "",
+[2026-12-06T11:48:37.716Z]                "fixedVersion": "1.18.4",
+[2026-12-06T11:48:37.716Z]                "currentVersion": "1.18.4",
+[2026-12-06T11:48:37.716Z]                "currentValue": "1.18.4",
+[2026-12-06T11:48:37.716Z]                "newValue": "1.19.2",
+[2026-12-06T11:48:37.716Z]                "newVersion": "1.19.2",
+[2026-12-06T11:48:37.716Z]                "packageFile": "mise.toml",
+[2026-12-06T11:48:37.716Z]                "updateType": "minor",
+[2026-12-06T11:48:37.716Z]                "packageName": "pypa/pipx"
+[2026-12-06T11:48:37.716Z]              }
+[2026-12-06T11:48:37.716Z]            ]
+[2026-12-06T11:48:37.716Z]          },
+[2026-12-06T11:48:37.716Z]          {
+[2026-12-06T11:48:37.716Z]            "baseBranch": "main",
+[2026-12-06T11:48:37.716Z]            "branchName": "renovate/pipx-schemathesis-4.x",
+[2026-12-06T11:48:37.716Z]            "prNo": 27,
+[2026-12-06T11:48:37.716Z]            "prTitle": "chore(deps): update dependency pipx:schemathesis to v4.35.0",
+[2026-12-06T11:48:37.716Z]            "result": "done",
+[2026-12-06T11:48:37.716Z]            "upgrades": [
+[2026-12-06T11:48:37.716Z]              {
+[2026-12-06T11:48:37.716Z]                "datasource": "pypi",
+[2026-12-06T11:48:37.716Z]                "depName": "pipx:schemathesis",
+[2026-12-06T11:48:37.716Z]                "displayPending": "",
+[2026-12-06T11:48:37.716Z]                "fixedVersion": "4.1.3",
+[2026-12-06T11:48:37.716Z]                "currentVersion": "4.1.3",
+[2026-12-06T11:48:37.716Z]                "currentValue": "4.1.3",
+[2026-12-06T11:48:37.716Z]                "newValue": "4.35.0",
+[2026-12-06T11:48:37.716Z]                "newVersion": "4.35.0",
+[2026-12-06T11:48:37.716Z]                "packageFile": "mise.toml",
+[2026-12-06T11:48:37.716Z]                "updateType": "minor",
+[2026-12-06T11:48:37.716Z]                "packageName": "schemathesis"
+[2026-12-06T11:48:37.716Z]              }
+[2026-12-06T11:48:37.716Z]            ]
+[2026-12-06T11:48:37.716Z]          },
+[2026-12-06T11:48:37.716Z]          {
+[2026-12-06T11:48:37.716Z]            "baseBranch": "main",
+[2026-12-06T11:48:37.716Z]            "branchName": "renovate/jdx-mise-action-5.x",
+[2026-12-06T11:48:37.716Z]            "prNo": null,
+[2026-12-06T11:48:37.716Z]            "prTitle": "chore(deps): update jdx/mise-action action to v5.5.0",
+[2026-12-06T11:48:37.716Z]            "result": "branch-limit-reached",
+[2026-12-06T11:48:37.716Z]            "upgrades": [
+[2026-12-06T11:48:37.716Z]              {
+[2026-12-06T11:48:37.716Z]                "datasource": "github-tags",
+[2026-12-06T11:48:37.716Z]                "depName": "jdx/mise-action",
+[2026-12-06T11:48:37.716Z]                "displayPending": "",
+[2026-12-06T11:48:37.716Z]                "fixedVersion": "v5.2.4",
+[2026-12-06T11:48:37.716Z]                "currentVersion": "v5.2.4",
+[2026-12-06T11:48:37.716Z]                "currentValue": "v5.2.4",
+[2026-12-06T11:48:37.716Z]                "currentDigest": "6be3c7ed4c21d4f76b208d351d95aac273ebb76d",
+[2026-12-06T11:48:37.716Z]                "newValue": "v5.5.0",
+[2026-12-06T11:48:37.716Z]                "newVersion": "v5.5.0",
+[2026-12-06T11:48:37.716Z]                "newDigest": "7e2b3c3d1450331892809a84e22e30e3f52c1e92",
+[2026-12-06T11:48:37.716Z]                "packageFile": ".github/workflows/test.yaml",
+[2026-12-06T11:48:37.716Z]                "updateType": "minor",
+[2026-12-06T11:48:37.716Z]                "packageName": "jdx/mise-action"
+[2026-12-06T11:48:37.716Z]              },
+[2026-12-06T11:48:37.716Z]              {
+[2026-12-06T11:48:37.716Z]                "datasource": "github-tags",
+[2026-12-06T11:48:37.716Z]                "depName": "jdx/mise-action",
+[2026-12-06T11:48:37.716Z]                "displayPending": "",
+[2026-12-06T11:48:37.716Z]                "fixedVersion": "v5.2.4",
+[2026-12-06T11:48:37.716Z]                "currentVersion": "v5.2.4",
+[2026-12-06T11:48:37.716Z]                "currentValue": "v5.2.4",
+[2026-12-06T11:48:37.716Z]                "currentDigest": "6be3c7ed4c21d4f76b208d351d95aac273ebb76d",
+[2026-12-06T11:48:37.716Z]                "newValue": "v5.5.0",
+[2026-12-06T11:48:37.716Z]                "newVersion": "v5.5.0",
+[2026-12-06T11:48:37.716Z]                "newDigest": "7e2b3c3d1450331892809a84e22e30e3f52c1e92",
+[2026-12-06T11:48:37.716Z]                "packageFile": ".github/workflows/scheduled-test.yaml",
+[2026-12-06T11:48:37.716Z]                "updateType": "minor",
+[2026-12-06T11:48:37.716Z]                "packageName": "jdx/mise-action"
+[2026-12-06T11:48:37.716Z]              },
+[2026-12-06T11:48:37.716Z]              {
+[2026-12-06T11:48:37.716Z]                "datasource": "github-tags",
+[2026-12-06T11:48:37.716Z]                "depName": "jdx/mise-action",
+[2026-12-06T11:48:37.716Z]                "displayPending": "",
+[2026-12-06T11:48:37.716Z]                "fixedVersion": "v5.2.4",
+[2026-12-06T11:48:37.716Z]                "currentVersion": "v5.2.4",
+[2026-12-06T11:48:37.716Z]                "currentValue": "v5.2.4",
+[2026-12-06T11:48:37.716Z]                "currentDigest": "6be3c7ed4c21d4f76b208d351d95aac273ebb76d",
+[2026-12-06T11:48:37.716Z]                "newValue": "v5.5.0",
+[2026-12-06T11:48:37.716Z]                "newVersion": "v5.5.0",
+[2026-12-06T11:48:37.716Z]                "newDigest": "7e2b3c3d1450331892809a84e22e30e3f52c1e92",
+[2026-12-06T11:48:37.716Z]                "packageFile": ".github/workflows/deploy-pages.yaml",
+[2026-12-06T11:48:37.716Z]                "updateType": "minor",
+[2026-12-06T11:48:37.716Z]                "packageName": "jdx/mise-action"
+[2026-12-06T11:48:37.716Z]              }
+[2026-12-06T11:48:37.716Z]            ]
+[2026-12-06T11:48:37.716Z]          },
+[2026-12-06T11:48:37.716Z]          {
+[2026-12-06T11:48:37.716Z]            "baseBranch": "main",
+[2026-12-06T11:48:37.716Z]            "branchName": "renovate/node-24.x",
+[2026-12-06T11:48:37.716Z]            "prNo": null,
+[2026-12-06T11:48:37.716Z]            "prTitle": "chore(deps): update node.js to v24.23.0",
+[2026-12-06T11:48:37.716Z]            "result": "branch-limit-reached",
+[2026-12-06T11:48:37.716Z]            "upgrades": [
+[2026-12-06T11:48:37.716Z]              {
+[2026-12-06T11:48:37.716Z]                "datasource": "node-version",
+[2026-12-06T11:48:37.716Z]                "depName": "node",
+[2026-12-06T11:48:37.716Z]                "displayPending": "",
+[2026-12-06T11:48:37.716Z]                "fixedVersion": "24.22.2",
+[2026-12-06T11:48:37.716Z]                "currentVersion": "v24.22.2",
+[2026-12-06T11:48:37.716Z]                "currentValue": "24.22.2",
+[2026-12-06T11:48:37.716Z]                "newValue": "24.23.0",
+[2026-12-06T11:48:37.716Z]                "newVersion": "v24.23.0",
+[2026-12-06T11:48:37.716Z]                "packageFile": "mise.toml",
+[2026-12-06T11:48:37.716Z]                "updateType": "minor",
+[2026-12-06T11:48:37.716Z]                "packageName": "node"
+[2026-12-06T11:48:37.716Z]              }
+[2026-12-06T11:48:37.716Z]            ]
+[2026-12-06T11:48:37.716Z]          },
+[2026-12-06T11:48:37.716Z]          {
+[2026-12-06T11:48:37.716Z]            "baseBranch": "main",
+[2026-12-06T11:48:37.716Z]            "branchName": "renovate/node-26.x",
+[2026-12-06T11:48:37.716Z]            "prNo": 38,
+[2026-12-06T11:48:37.716Z]            "prTitle": "chore(deps): update node.js to v26",
+[2026-12-06T11:48:37.717Z]            "result": "done",
+[2026-12-06T11:48:37.717Z]            "upgrades": [
+[2026-12-06T11:48:37.717Z]              {
+[2026-12-06T11:48:37.717Z]                "datasource": "node-version",
+[2026-12-06T11:48:37.717Z]                "depName": "node",
+[2026-12-06T11:48:37.717Z]                "displayPending": "",
+[2026-12-06T11:48:37.717Z]                "fixedVersion": "24.22.2",
+[2026-12-06T11:48:37.717Z]                "currentVersion": "v24.22.2",
+[2026-12-06T11:48:37.717Z]                "currentValue": "24.22.2",
+[2026-12-06T11:48:37.717Z]                "newValue": "26.14.0",
+[2026-12-06T11:48:37.717Z]                "newVersion": "v26.14.0",
+[2026-12-06T11:48:37.717Z]                "packageFile": "mise.toml",
+[2026-12-06T11:48:37.717Z]                "updateType": "major",
+[2026-12-06T11:48:37.717Z]                "packageName": "node"
+[2026-12-06T11:48:37.717Z]              }
+[2026-12-06T11:48:37.717Z]            ]
+[2026-12-06T11:48:37.717Z]          }
+[2026-12-06T11:48:37.717Z]        ]
+[2026-12-06T11:48:37.717Z] DEBUG: Updates summary (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.717Z]        "updateSummary": [
+[2026-12-06T11:48:37.717Z]          {
+[2026-12-06T11:48:37.717Z]            "baseBranch": "main",
+[2026-12-06T11:48:37.717Z]            "total": 13,
+[2026-12-06T11:48:37.717Z]            "vulnerabilityAlert": 0,
+[2026-12-06T11:48:37.717Z]            "updates": {"patch": 1, "minor": 11, "major": 1},
+[2026-12-06T11:48:37.717Z]            "managers": {
+[2026-12-06T11:48:37.717Z]              "mise": {
+[2026-12-06T11:48:37.717Z]                "total": 7,
+[2026-12-06T11:48:37.717Z]                "vulnerabilityAlert": 0,
+[2026-12-06T11:48:37.717Z]                "updates": {"patch": 1, "minor": 5, "major": 1}
+[2026-12-06T11:48:37.717Z]              },
+[2026-12-06T11:48:37.717Z]              "github-actions": {
+[2026-12-06T11:48:37.717Z]                "total": 6,
+[2026-12-06T11:48:37.717Z]                "vulnerabilityAlert": 0,
+[2026-12-06T11:48:37.717Z]                "updates": {"minor": 6}
+[2026-12-06T11:48:37.717Z]              }
+[2026-12-06T11:48:37.717Z]            }
+[2026-12-06T11:48:37.717Z]          }
+[2026-12-06T11:48:37.717Z]        ]
+[2026-12-06T11:48:37.717Z] DEBUG: Renovate repository PR statistics (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.717Z]        "stats": {"total": 37, "open": 3, "closed": 6, "merged": 28},
+[2026-12-06T11:48:37.717Z]        "lastPRMergedAt": "2026-10-30T11:02:13Z"
+[2026-12-06T11:48:37.717Z] DEBUG: Repository result: done, status: activated, enabled: true, onboarded: true (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.721Z] DEBUG: Repository timing splits (milliseconds) (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.721Z]        "splits": {"init": 3472, "onboarding": 1, "extract": 425, "lookup": 6285, "update": 26053},
+[2026-12-06T11:48:37.721Z]        "total": 38127
+[2026-12-06T11:48:37.722Z] DEBUG: Package cache statistics (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.722Z]        "get": {"count": 284, "avgMs": 1, "medianMs": 0, "maxMs": 24, "totalMs": 288},
+[2026-12-06T11:48:37.722Z]        "set": {"count": 282, "avgMs": 4, "medianMs": 1, "maxMs": 443, "totalMs": 1058}
+[2026-12-06T11:48:37.722Z] DEBUG: Datasource cache statistics (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.722Z]        "pypi": {"https://pypi.org/pypi": {"hit": 1, "miss": 4, "set": 4, "skip": 0}},
+[2026-12-06T11:48:37.722Z]        "node-version": {"https://nodejs.org/dist": {"hit": 0, "miss": 0, "set": 0, "skip": 2}},
+[2026-12-06T11:48:37.722Z]        "npm": {"https://registry.npmjs.org": {"hit": 0, "miss": 0, "set": 0, "skip": 2}},
+[2026-12-06T11:48:37.722Z]        "github-tags": {
+[2026-12-06T11:48:37.722Z]          "https://github.com": {"hit": 0, "miss": 0, "set": 0, "skip": 7},
+[2026-12-06T11:48:37.722Z]          "https://api.github.com": {"hit": 0, "miss": 0, "set": 0, "skip": 3}
+[2026-12-06T11:48:37.722Z]        },
+[2026-12-06T11:48:37.722Z]        "github-releases": {"https://github.com": {"hit": 0, "miss": 0, "set": 0, "skip": 4}},
+[2026-12-06T11:48:37.722Z]        "github-release-attachments": {"https://github.com": {"hit": 0, "miss": 0, "set": 0, "skip": 1}}
+[2026-12-06T11:48:37.723Z] DEBUG: HTTP statistics (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.723Z]        "hosts": {
+[2026-12-06T11:48:37.723Z]          "api.github.com": {
+[2026-12-06T11:48:37.723Z]            "count": 84,
+[2026-12-06T11:48:37.723Z]            "reqAvgMs": 477,
+[2026-12-06T11:48:37.723Z]            "reqMedianMs": 411,
+[2026-12-06T11:48:37.723Z]            "reqMaxMs": 1192,
+[2026-12-06T11:48:37.723Z]            "queueAvgMs": 0,
+[2026-12-06T11:48:37.723Z]            "queueMedianMs": 0,
+[2026-12-06T11:48:37.723Z]            "queueMaxMs": 1
+[2026-12-06T11:48:37.723Z]          },
+[2026-12-06T11:48:37.723Z]          "nodejs.org": {
+[2026-12-06T11:48:37.723Z]            "count": 1,
+[2026-12-06T11:48:37.723Z]            "reqAvgMs": 71,
+[2026-12-06T11:48:37.723Z]            "reqMedianMs": 71,
+[2026-12-06T11:48:37.723Z]            "reqMaxMs": 71,
+[2026-12-06T11:48:37.723Z]            "queueAvgMs": 1,
+[2026-12-06T11:48:37.723Z]            "queueMedianMs": 1,
+[2026-12-06T11:48:37.723Z]            "queueMaxMs": 1
+[2026-12-06T11:48:37.723Z]          },
+[2026-12-06T11:48:37.723Z]          "pypi.org": {
+[2026-12-06T11:48:37.723Z]            "count": 4,
+[2026-12-06T11:48:37.723Z]            "reqAvgMs": 119,
+[2026-12-06T11:48:37.723Z]            "reqMedianMs": 179,
+[2026-12-06T11:48:37.723Z]            "reqMaxMs": 192,
+[2026-12-06T11:48:37.723Z]            "queueAvgMs": 0,
+[2026-12-06T11:48:37.723Z]            "queueMedianMs": 0,
+[2026-12-06T11:48:37.723Z]            "queueMaxMs": 0
+[2026-12-06T11:48:37.723Z]          },
+[2026-12-06T11:48:37.723Z]          "registry.npmjs.org": {
+[2026-12-06T11:48:37.724Z]            "count": 2,
+[2026-12-06T11:48:37.724Z]            "reqAvgMs": 125,
+[2026-12-06T11:48:37.724Z]            "reqMedianMs": 212,
+[2026-12-06T11:48:37.724Z]            "reqMaxMs": 212,
+[2026-12-06T11:48:37.724Z]            "queueAvgMs": 13,
+[2026-12-06T11:48:37.724Z]            "queueMedianMs": 24,
+[2026-12-06T11:48:37.724Z]            "queueMaxMs": 24
+[2026-12-06T11:48:37.724Z]          }
+[2026-12-06T11:48:37.724Z]        },
+[2026-12-06T11:48:37.724Z]        "requests": 91
+[2026-12-06T11:48:37.724Z] DEBUG: HTTP cache statistics (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.724Z]        "https://api.github.com": {
+[2026-12-06T11:48:37.724Z]          "/repos/idelsink/ikea-openapi/contents/renovate.json": {"hit": 3, "miss": 0},
+[2026-12-06T11:48:37.724Z]          "/repos/idelsink/ikea-openapi/issues/2": {"hit": 3, "miss": 1},
+[2026-12-06T11:48:37.724Z]          "/repos/idelsink/ikea-openapi/pulls": {"hit": 0, "miss": 1},
+[2026-12-06T11:48:37.724Z]          "/repos/idelsink/ikea-openapi/rules/branches/main": {"hit": 0, "miss": 1},
+[2026-12-06T11:48:37.724Z]          "/repos/idelsink/renovate-runner/contents/default.json": {
+[2026-12-06T11:48:37.724Z]            "hit": 0,
+[2026-12-06T11:48:37.724Z]            "miss": 1
+[2026-12-06T11:48:37.724Z]          },
+[2026-12-06T11:48:37.724Z]          "/repos/nodejs/node": {"hit": 0, "miss": 1},
+[2026-12-06T11:48:37.724Z]          "/repos/nodejs/node/git/blobs/8d843d8c7906ee2e4ac12989e5500954a0a97f80": {
+[2026-12-06T11:48:37.724Z]            "hit": 0,
+[2026-12-06T11:48:37.724Z]            "miss": 1
+[2026-12-06T11:48:37.724Z]          },
+[2026-12-06T11:48:37.724Z]          "/repos/nodejs/node/git/trees/main": {"hit": 0, "miss": 1},
+[2026-12-06T11:48:37.724Z]          "/repos/pypa/pipx": {"hit": 0, "miss": 1},
+[2026-12-06T11:48:37.724Z]          "/repos/pypa/pipx/git/trees/main": {"hit": 0, "miss": 1},
+[2026-12-06T11:48:37.724Z]          "/repos/schemathesis/schemathesis": {"hit": 0, "miss": 1},
+[2026-12-06T11:48:37.724Z]          "/repos/schemathesis/schemathesis/git/blobs/c4d386f9465d30ccb4ed6b38381dc388027232ee": {
+[2026-12-06T11:48:37.724Z]            "hit": 0,
+[2026-12-06T11:48:37.724Z]            "miss": 1
+[2026-12-06T11:48:37.724Z]          },
+[2026-12-06T11:48:37.724Z]          "/repos/schemathesis/schemathesis/git/trees/master": {"hit": 0, "miss": 1}
+[2026-12-06T11:48:37.724Z]        },
+[2026-12-06T11:48:37.724Z]        "https://registry.npmjs.org": {
+[2026-12-06T11:48:37.724Z]          "/@quobix%2Fvacuum": {"hit": 0, "miss": 1},
+[2026-12-06T11:48:37.724Z]          "/@redocly%2Fcli": {"hit": 0, "miss": 1}
+[2026-12-06T11:48:37.724Z]        }
+[2026-12-06T11:48:37.724Z] DEBUG: Lookup statistics (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.724Z]        "pypi": {"count": 4, "avgMs": 167, "medianMs": 220, "maxMs": 274, "totalMs": 666},
+[2026-12-06T11:48:37.724Z]        "node-version": {"count": 1, "avgMs": 182, "medianMs": 182, "maxMs": 182, "totalMs": 182},
+[2026-12-06T11:48:37.724Z]        "npm": {"count": 2, "avgMs": 263, "medianMs": 434, "maxMs": 434, "totalMs": 526},
+[2026-12-06T11:48:37.724Z]        "github-tags": {"count": 11, "avgMs": 1541, "medianMs": 1012, "maxMs": 5748, "totalMs": 16947},
+[2026-12-06T11:48:37.724Z]        "github-releases": {"count": 3, "avgMs": 960, "medianMs": 1020, "maxMs": 1241, "totalMs": 2880},
+[2026-12-06T11:48:37.724Z]        "github-release-attachments": {"count": 3, "avgMs": 2599, "medianMs": 2865, "maxMs": 2866, "totalMs": 7797}
+[2026-12-06T11:48:37.725Z] DEBUG: getReleases statistics summary (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.725Z]        "stats": {
+[2026-12-06T11:48:37.725Z]          "count": 23,
+[2026-12-06T11:48:37.725Z]          "avgMs": 1560,
+[2026-12-06T11:48:37.725Z]          "medianMs": 787.148381,
+[2026-12-06T11:48:37.725Z]          "maxMs": 9979.094729,
+[2026-12-06T11:48:37.725Z]          "totalMs": 35877.686064
+[2026-12-06T11:48:37.725Z]        },
+[2026-12-06T11:48:37.725Z]        "datasources": {
+[2026-12-06T11:48:37.725Z]          "pypi": {
+[2026-12-06T11:48:37.725Z]            "stats": {
+[2026-12-06T11:48:37.725Z]              "count": 4,
+[2026-12-06T11:48:37.725Z]              "avgMs": 133,
+[2026-12-06T11:48:37.725Z]              "medianMs": 195.62306,
+[2026-12-06T11:48:37.725Z]              "maxMs": 221.039515,
+[2026-12-06T11:48:37.725Z]              "totalMs": 532.695443
+[2026-12-06T11:48:37.725Z]            },
+[2026-12-06T11:48:37.725Z]            "registryUrls": {
+[2026-12-06T11:48:37.725Z]              "https://pypi.org/pypi": {
+[2026-12-06T11:48:37.725Z]                "stats": {
+[2026-12-06T11:48:37.725Z]                  "count": 4,
+[2026-12-06T11:48:37.725Z]                  "avgMs": 133,
+[2026-12-06T11:48:37.725Z]                  "medianMs": 195.62306,
+[2026-12-06T11:48:37.725Z]                  "maxMs": 221.039515,
+[2026-12-06T11:48:37.725Z]                  "totalMs": 532.695443
+[2026-12-06T11:48:37.725Z]                }
+[2026-12-06T11:48:37.725Z]              }
+[2026-12-06T11:48:37.725Z]            }
+[2026-12-06T11:48:37.725Z]          },
+[2026-12-06T11:48:37.725Z]          "node-version": {
+[2026-12-06T11:48:37.725Z]            "stats": {
+[2026-12-06T11:48:37.725Z]              "count": 2,
+[2026-12-06T11:48:37.725Z]              "avgMs": 54,
+[2026-12-06T11:48:37.725Z]              "medianMs": 106.33843,
+[2026-12-06T11:48:37.725Z]              "maxMs": 106.33843,
+[2026-12-06T11:48:37.725Z]              "totalMs": 107.690758
+[2026-12-06T11:48:37.725Z]            },
+[2026-12-06T11:48:37.725Z]            "registryUrls": {
+[2026-12-06T11:48:37.725Z]              "https://nodejs.org/dist": {
+[2026-12-06T11:48:37.725Z]                "stats": {
+[2026-12-06T11:48:37.725Z]                  "count": 2,
+[2026-12-06T11:48:37.725Z]                  "avgMs": 54,
+[2026-12-06T11:48:37.726Z]                  "medianMs": 106.33843,
+[2026-12-06T11:48:37.726Z]                  "maxMs": 106.33843,
+[2026-12-06T11:48:37.726Z]                  "totalMs": 107.690758
+[2026-12-06T11:48:37.726Z]                }
+[2026-12-06T11:48:37.726Z]              }
+[2026-12-06T11:48:37.726Z]            }
+[2026-12-06T11:48:37.726Z]          },
+[2026-12-06T11:48:37.726Z]          "npm": {
+[2026-12-06T11:48:37.726Z]            "stats": {
+[2026-12-06T11:48:37.726Z]              "count": 2,
+[2026-12-06T11:48:37.726Z]              "avgMs": 220,
+[2026-12-06T11:48:37.726Z]              "medianMs": 373.955424,
+[2026-12-06T11:48:37.726Z]              "maxMs": 373.955424,
+[2026-12-06T11:48:37.726Z]              "totalMs": 439.453464
+[2026-12-06T11:48:37.726Z]            },
+[2026-12-06T11:48:37.726Z]            "registryUrls": {
+[2026-12-06T11:48:37.726Z]              "https://registry.npmjs.org": {
+[2026-12-06T11:48:37.726Z]                "stats": {
+[2026-12-06T11:48:37.726Z]                  "count": 2,
+[2026-12-06T11:48:37.726Z]                  "avgMs": 220,
+[2026-12-06T11:48:37.726Z]                  "medianMs": 373.955424,
+[2026-12-06T11:48:37.726Z]                  "maxMs": 373.955424,
+[2026-12-06T11:48:37.726Z]                  "totalMs": 439.453464
+[2026-12-06T11:48:37.726Z]                }
+[2026-12-06T11:48:37.726Z]              }
+[2026-12-06T11:48:37.726Z]            }
+[2026-12-06T11:48:37.726Z]          },
+[2026-12-06T11:48:37.726Z]          "github-tags": {
+[2026-12-06T11:48:37.726Z]            "stats": {
+[2026-12-06T11:48:37.726Z]              "count": 10,
+[2026-12-06T11:48:37.726Z]              "avgMs": 2917,
+[2026-12-06T11:48:37.726Z]              "medianMs": 1047.457127,
+[2026-12-06T11:48:37.726Z]              "maxMs": 9979.094729,
+[2026-12-06T11:48:37.726Z]              "totalMs": 29174.60311
+[2026-12-06T11:48:37.726Z]            },
+[2026-12-06T11:48:37.726Z]            "registryUrls": {
+[2026-12-06T11:48:37.726Z]              "https://github.com": {
+[2026-12-06T11:48:37.726Z]                "stats": {
+[2026-12-06T11:48:37.726Z]                  "count": 7,
+[2026-12-06T11:48:37.726Z]                  "avgMs": 1688,
+[2026-12-06T11:48:37.726Z]                  "medianMs": 988.34849,
+[2026-12-06T11:48:37.726Z]                  "maxMs": 5723.918384,
+[2026-12-06T11:48:37.726Z]                  "totalMs": 11814.298214999999
+[2026-12-06T11:48:37.726Z]                }
+[2026-12-06T11:48:37.726Z]              },
+[2026-12-06T11:48:37.726Z]              "https://api.github.com": {
+[2026-12-06T11:48:37.726Z]                "stats": {
+[2026-12-06T11:48:37.726Z]                  "count": 3,
+[2026-12-06T11:48:37.726Z]                  "avgMs": 5787,
+[2026-12-06T11:48:37.726Z]                  "medianMs": 6602.447583,
+[2026-12-06T11:48:37.726Z]                  "maxMs": 9979.094729,
+[2026-12-06T11:48:37.726Z]                  "totalMs": 17360.304895
+[2026-12-06T11:48:37.726Z]                }
+[2026-12-06T11:48:37.726Z]              }
+[2026-12-06T11:48:37.726Z]            }
+[2026-12-06T11:48:37.726Z]          },
+[2026-12-06T11:48:37.726Z]          "github-releases": {
+[2026-12-06T11:48:37.726Z]            "stats": {
+[2026-12-06T11:48:37.726Z]              "count": 4,
+[2026-12-06T11:48:37.726Z]              "avgMs": 711,
+[2026-12-06T11:48:37.726Z]              "medianMs": 1005.474626,
+[2026-12-06T11:48:37.726Z]              "maxMs": 1224.956261,
+[2026-12-06T11:48:37.726Z]              "totalMs": 2845.1709080000005
+[2026-12-06T11:48:37.726Z]            },
+[2026-12-06T11:48:37.726Z]            "registryUrls": {
+[2026-12-06T11:48:37.726Z]              "https://github.com": {
+[2026-12-06T11:48:37.726Z]                "stats": {
+[2026-12-06T11:48:37.726Z]                  "count": 4,
+[2026-12-06T11:48:37.726Z]                  "avgMs": 711,
+[2026-12-06T11:48:37.726Z]                  "medianMs": 1005.474626,
+[2026-12-06T11:48:37.726Z]                  "maxMs": 1224.956261,
+[2026-12-06T11:48:37.726Z]                  "totalMs": 2845.1709080000005
+[2026-12-06T11:48:37.726Z]                }
+[2026-12-06T11:48:37.726Z]              }
+[2026-12-06T11:48:37.726Z]            }
+[2026-12-06T11:48:37.726Z]          },
+[2026-12-06T11:48:37.726Z]          "github-release-attachments": {
+[2026-12-06T11:48:37.726Z]            "stats": {
+[2026-12-06T11:48:37.726Z]              "count": 1,
+[2026-12-06T11:48:37.726Z]              "avgMs": 2778,
+[2026-12-06T11:48:37.726Z]              "medianMs": 2778.072381,
+[2026-12-06T11:48:37.726Z]              "maxMs": 2778.072381,
+[2026-12-06T11:48:37.726Z]              "totalMs": 2778.072381
+[2026-12-06T11:48:37.726Z]            },
+[2026-12-06T11:48:37.726Z]            "registryUrls": {
+[2026-12-06T11:48:37.726Z]              "https://github.com": {
+[2026-12-06T11:48:37.726Z]                "stats": {
+[2026-12-06T11:48:37.726Z]                  "count": 1,
+[2026-12-06T11:48:37.726Z]                  "avgMs": 2778,
+[2026-12-06T11:48:37.726Z]                  "medianMs": 2778.072381,
+[2026-12-06T11:48:37.726Z]                  "maxMs": 2778.072381,
+[2026-12-06T11:48:37.726Z]                  "totalMs": 2778.072381
+[2026-12-06T11:48:37.726Z]                }
+[2026-12-06T11:48:37.726Z]              }
+[2026-12-06T11:48:37.726Z]            }
+[2026-12-06T11:48:37.726Z]          }
+[2026-12-06T11:48:37.726Z]        }
+[2026-12-06T11:48:37.726Z] DEBUG: Cache fallback URLs (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.726Z]        "count": 0,
+[2026-12-06T11:48:37.726Z]        "hits": {}
+[2026-12-06T11:48:37.726Z] DEBUG: Git operations statistics (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.726Z]        "other": {
+[2026-12-06T11:48:37.726Z]          "count": 5,
+[2026-12-06T11:48:37.726Z]          "avgMs": 216,
+[2026-12-06T11:48:37.726Z]          "medianMs": 11.91808,
+[2026-12-06T11:48:37.726Z]          "maxMs": 1031.982848,
+[2026-12-06T11:48:37.726Z]          "totalMs": 1079
+[2026-12-06T11:48:37.726Z]        },
+[2026-12-06T11:48:37.726Z]        "clone": {
+[2026-12-06T11:48:37.726Z]          "count": 1,
+[2026-12-06T11:48:37.726Z]          "avgMs": 1054,
+[2026-12-06T11:48:37.726Z]          "medianMs": 1054.281216,
+[2026-12-06T11:48:37.726Z]          "maxMs": 1054.281216,
+[2026-12-06T11:48:37.726Z]          "totalMs": 1055
+[2026-12-06T11:48:37.726Z]        }
+[2026-12-06T11:48:37.726Z]  INFO: Repository finished (repository=idelsink/ikea-openapi)
+[2026-12-06T11:48:37.726Z]        "cloned": true,
+[2026-12-06T11:48:37.726Z]        "durationMs": 38127,
+[2026-12-06T11:48:37.726Z]        "result": "done",
+[2026-12-06T11:48:37.726Z]        "status": "activated",
+[2026-12-06T11:48:37.726Z]        "enabled": true,
+[2026-12-06T11:48:37.726Z]        "onboarded": true,
+[2026-12-06T11:48:37.726Z]        "exitCode": 0
+[2026-12-06T11:48:37.726Z] DEBUG: Checking file package cache for expired items
+[2026-12-06T11:48:38.171Z] DEBUG: Cache GC: kept 268 content entries (2454721 bytes), removed 0 orphaned (0 bytes) in 418ms
+[2026-12-06T11:48:38.171Z] DEBUG: Deleted 0 of 281 file cached entries in 444ms
